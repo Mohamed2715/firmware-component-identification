@@ -1,0 +1,279 @@
+{
+  "images_evaluated": 5,
+  "overall": {
+    "component": {
+      "tp": 44,
+      "fp": 0,
+      "fn": 9,
+      "precision": 1.0,
+      "recall": 0.8302,
+      "f1": 0.9072
+    },
+    "version": {
+      "tp": 19,
+      "fp": 8,
+      "fn": 17,
+      "precision": 0.7037,
+      "recall": 0.5278,
+      "f1": 0.6032
+    }
+  },
+  "per_image": {
+    "tplink_archer-c1200_v1_160627": {
+      "component": {
+        "tp": 21,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.913,
+        "f1": 0.9545
+      },
+      "version": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.8333,
+        "f1": 0.9091
+      }
+    },
+    "tplink_archer-c20_v5_181213": {
+      "component": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "version": {
+        "tp": 4,
+        "fp": 2,
+        "fn": 3,
+        "precision": 0.6667,
+        "recall": 0.5714,
+        "f1": 0.6154
+      }
+    },
+    "tplink_archer-c7_v2_151014": {
+      "component": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.8889
+      },
+      "version": {
+        "tp": 4,
+        "fp": 1,
+        "fn": 3,
+        "precision": 0.8,
+        "recall": 0.5714,
+        "f1": 0.6667
+      }
+    },
+    "tplink_tl-wr1043nd_v1_2010": {
+      "component": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.7143,
+        "f1": 0.8333
+      },
+      "version": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 4,
+        "precision": 0.3333,
+        "recall": 0.2,
+        "f1": 0.25
+      }
+    },
+    "tplink_tl-wr940n_v2_130709": {
+      "component": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1.0,
+        "recall": 0.5714,
+        "f1": 0.7273
+      },
+      "version": {
+        "tp": 0,
+        "fp": 3,
+        "fn": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    }
+  },
+  "disagreements": [
+    {
+      "image": "tplink_archer-c1200_v1_160627",
+      "kind": "missed_by_tool",
+      "library": "libubox"
+    },
+    {
+      "image": "tplink_archer-c1200_v1_160627",
+      "kind": "missed_by_tool",
+      "library": "libupnp"
+    },
+    {
+      "image": "tplink_archer-c1200_v1_160627",
+      "kind": "wrong_version",
+      "library": "libupnp",
+      "manual": "1.3.1",
+      "tool": "-"
+    },
+    {
+      "image": "tplink_archer-c1200_v1_160627",
+      "kind": "wrong_version",
+      "library": "libupnp",
+      "manual": "1.6.19",
+      "tool": "-"
+    },
+    {
+      "image": "tplink_archer-c20_v5_181213",
+      "kind": "wrong_version",
+      "library": "iptables",
+      "manual": "1.4.5",
+      "tool": "1.4.21"
+    },
+    {
+      "image": "tplink_archer-c20_v5_181213",
+      "kind": "wrong_version",
+      "library": "libc",
+      "manual": "0.9.33.2",
+      "tool": "unknown"
+    },
+    {
+      "image": "tplink_archer-c20_v5_181213",
+      "kind": "wrong_version",
+      "library": "openssl",
+      "manual": "0.9.8zh",
+      "tool": "1.0.1e"
+    },
+    {
+      "image": "tplink_archer-c7_v2_151014",
+      "kind": "missed_by_tool",
+      "library": "busybox"
+    },
+    {
+      "image": "tplink_archer-c7_v2_151014",
+      "kind": "missed_by_tool",
+      "library": "libxml2"
+    },
+    {
+      "image": "tplink_archer-c7_v2_151014",
+      "kind": "wrong_version",
+      "library": "busybox",
+      "manual": "1.01",
+      "tool": "-"
+    },
+    {
+      "image": "tplink_archer-c7_v2_151014",
+      "kind": "wrong_version",
+      "library": "iptables",
+      "manual": "1.4.5",
+      "tool": "1.4.21"
+    },
+    {
+      "image": "tplink_archer-c7_v2_151014",
+      "kind": "wrong_version",
+      "library": "libc",
+      "manual": "0.9.30",
+      "tool": "unknown"
+    },
+    {
+      "image": "tplink_tl-wr1043nd_v1_2010",
+      "kind": "missed_by_tool",
+      "library": "busybox"
+    },
+    {
+      "image": "tplink_tl-wr1043nd_v1_2010",
+      "kind": "missed_by_tool",
+      "library": "libxml2"
+    },
+    {
+      "image": "tplink_tl-wr1043nd_v1_2010",
+      "kind": "wrong_version",
+      "library": "busybox",
+      "manual": "1.01",
+      "tool": "-"
+    },
+    {
+      "image": "tplink_tl-wr1043nd_v1_2010",
+      "kind": "wrong_version",
+      "library": "hostapd",
+      "manual": "0.5.9",
+      "tool": "0.5"
+    },
+    {
+      "image": "tplink_tl-wr1043nd_v1_2010",
+      "kind": "wrong_version",
+      "library": "libc",
+      "manual": "0.9.29",
+      "tool": "unknown"
+    },
+    {
+      "image": "tplink_tl-wr1043nd_v1_2010",
+      "kind": "wrong_version",
+      "library": "wpa_supplicant",
+      "manual": "0.5.9",
+      "tool": "0.5"
+    },
+    {
+      "image": "tplink_tl-wr940n_v2_130709",
+      "kind": "missed_by_tool",
+      "library": "busybox"
+    },
+    {
+      "image": "tplink_tl-wr940n_v2_130709",
+      "kind": "missed_by_tool",
+      "library": "libgcc"
+    },
+    {
+      "image": "tplink_tl-wr940n_v2_130709",
+      "kind": "missed_by_tool",
+      "library": "libxml2"
+    },
+    {
+      "image": "tplink_tl-wr940n_v2_130709",
+      "kind": "wrong_version",
+      "library": "busybox",
+      "manual": "1.01",
+      "tool": "-"
+    },
+    {
+      "image": "tplink_tl-wr940n_v2_130709",
+      "kind": "wrong_version",
+      "library": "hostapd",
+      "manual": "0.5.9",
+      "tool": "0.5"
+    },
+    {
+      "image": "tplink_tl-wr940n_v2_130709",
+      "kind": "wrong_version",
+      "library": "iptables",
+      "manual": "1.4.5",
+      "tool": "1.8.3"
+    },
+    {
+      "image": "tplink_tl-wr940n_v2_130709",
+      "kind": "wrong_version",
+      "library": "libc",
+      "manual": "0.9.30",
+      "tool": "unknown"
+    },
+    {
+      "image": "tplink_tl-wr940n_v2_130709",
+      "kind": "wrong_version",
+      "library": "wpa_supplicant",
+      "manual": "0.5.9",
+      "tool": "0.5"
+    }
+  ]
+}

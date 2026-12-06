@@ -1,0 +1,178 @@
+{
+ "image_id": "tplink_archer-c5_v1.20_141126",
+ "metadata": {
+  "image_id": "tplink_archer-c5_v1.20_141126",
+  "source": "tplink",
+  "vendor": "tp-link",
+  "device": "archer-c5_v1.20",
+  "release": "2014",
+  "target": "vendor",
+  "architecture": "unknown",
+  "year": 2014,
+  "filename": "tplink_archer-c5_v1.20_141126.bin",
+  "url": "https://static.tp-link.com/resources/software/Archer_C5_V1_141126.zip",
+  "manifest_file": "",
+  "size_bytes": 16384512,
+  "sha256": "25b4da440401105ea79550f0ec3f7db898c877b90cd093e80587f81ad926809b",
+  "downloaded_at": "2026-09-08T14:34:15+00:00"
+ },
+ "n_binaries": 224,
+ "n_stripped": 59,
+ "n_components": 8,
+ "by_banner": 4,
+ "by_classifier": 4,
+ "totals": {
+  "cves": 119,
+  "critical": 5,
+  "high": 25,
+  "kev": 0
+ },
+ "components": [
+  {
+   "library": "libc",
+   "version": "",
+   "branch": "",
+   "method": "classifier",
+   "confidence": 0.6975,
+   "arch": "mips_be",
+   "n_binaries": 8,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "lib/libdl-0.9.30.so",
+    "lib/libutil-0.9.30.so",
+    "lib/libnsl-0.9.30.so",
+    "lib/librt-0.9.30.so",
+    "lib/libpthread-0.9.30.so",
+    "lib/libcrypt-0.9.30.so",
+    "lib/libresolv-0.9.30.so",
+    "lib/libuClibc-0.9.30.so"
+   ],
+   "evidence": ""
+  },
+  {
+   "library": "dropbear",
+   "version": "2012.55",
+   "branch": "2012.55",
+   "method": "banner",
+   "confidence": 0.98,
+   "arch": "mips_be",
+   "n_binaries": 2,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "usr/bin/dropbearkey",
+    "usr/bin/dropbear"
+   ],
+   "evidence": "dropbear_2012.55",
+   "cve_precision": "exact_version",
+   "cve_count": 15,
+   "cve_status": "ok",
+   "max_cvss": 9.8,
+   "kev_count": 0
+  },
+  {
+   "library": "iptables",
+   "version": "1.4.21",
+   "branch": "1.4",
+   "method": "classifier",
+   "confidence": 0.65,
+   "arch": "mips_be",
+   "n_binaries": 2,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "sbin/iptables-multi",
+    "sbin/ip6tables-multi"
+   ],
+   "evidence": "",
+   "cve_precision": "version_branch",
+   "cve_count": 1,
+   "cve_status": "ok",
+   "max_cvss": 7.5,
+   "kev_count": 0
+  },
+  {
+   "library": "hostapd",
+   "version": "2.0",
+   "branch": "2.0",
+   "method": "banner",
+   "confidence": 0.98,
+   "arch": "mips_be",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "sbin/hostapd"
+   ],
+   "evidence": "hostapd v2.0",
+   "cve_precision": "exact_version",
+   "cve_count": 36,
+   "cve_status": "ok",
+   "max_cvss": 9.8,
+   "kev_count": 0
+  },
+  {
+   "library": "libgcc",
+   "version": "",
+   "branch": "",
+   "method": "classifier",
+   "confidence": 0.9775,
+   "arch": "mips_be",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "lib/libgcc_s.so.1"
+   ],
+   "evidence": ""
+  },
+  {
+   "library": "openssl",
+   "version": "1.0.0d",
+   "branch": "1.0.0",
+   "method": "banner",
+   "confidence": 0.9,
+   "arch": "mips_be",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "usr/sbin/ping6"
+   ],
+   "evidence": "OpenSSL 1.0.0d",
+   "cve_precision": "exact_version",
+   "cve_count": 67,
+   "cve_status": "ok",
+   "max_cvss": 9.8,
+   "kev_count": 0
+  },
+  {
+   "library": "sqlite",
+   "version": "",
+   "branch": "",
+   "method": "classifier",
+   "confidence": 0.98,
+   "arch": "mips_be",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "lib/libsqlite3.so.0.8.6"
+   ],
+   "evidence": ""
+  },
+  {
+   "library": "zlib",
+   "version": "1.2.6",
+   "branch": "1.2",
+   "method": "banner",
+   "confidence": 0.98,
+   "arch": "mips_be",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "lib/libz.so.1.2.6"
+   ],
+   "evidence": "deflate 1.2.6 Copyright",
+   "cve_precision": "exact_version",
+   "cve_count": 0,
+   "cve_status": "ok",
+   "max_cvss": 0.0,
+   "kev_count": 0
+  }
+ ]
+}

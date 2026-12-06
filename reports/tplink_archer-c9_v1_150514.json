@@ -1,0 +1,200 @@
+{
+ "image_id": "tplink_archer-c9_v1_150514",
+ "metadata": {
+  "image_id": "tplink_archer-c9_v1_150514",
+  "source": "tplink",
+  "vendor": "tp-link",
+  "device": "archer-c9_v1",
+  "release": "2015",
+  "target": "vendor",
+  "architecture": "unknown",
+  "year": 2015,
+  "filename": "tplink_archer-c9_v1_150514.bin",
+  "url": "https://static.tp-link.com/res/down/soft/Archer_C9_V1_150514_US.zip",
+  "manifest_file": "",
+  "size_bytes": 11146107,
+  "sha256": "a46bea7c1347310a82b7cafdd5c1923a6821a70c263418a4fa9e82c472142019",
+  "downloaded_at": "2026-09-08T14:33:49+00:00"
+ },
+ "n_binaries": 191,
+ "n_stripped": 122,
+ "n_components": 9,
+ "by_banner": 5,
+ "by_classifier": 4,
+ "totals": {
+  "cves": 79,
+  "critical": 5,
+  "high": 18,
+  "kev": 0
+ },
+ "components": [
+  {
+   "library": "libc",
+   "version": "",
+   "branch": "",
+   "method": "classifier",
+   "confidence": 1.0,
+   "arch": "arm_le",
+   "n_binaries": 10,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "lib/libdl-0.9.32.1.so",
+    "lib/libnsl-0.9.32.1.so",
+    "lib/libresolv-0.9.32.1.so",
+    "lib/ld-uClibc-0.9.32.1.so",
+    "lib/libcrypt-0.9.32.1.so",
+    "lib/librt-0.9.32.1.so",
+    "lib/libutil-0.9.32.1.so",
+    "lib/libpthread-0.9.32.1.so"
+   ],
+   "evidence": ""
+  },
+  {
+   "library": "iptables",
+   "version": "1.4.21",
+   "branch": "1.4",
+   "method": "classifier",
+   "confidence": 0.9125,
+   "arch": "arm_le",
+   "n_binaries": 4,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "sbin/iptables-multi",
+    "sbin/ip6tables-multi",
+    "lib/libip6tc.so.0.0.0",
+    "lib/libip4tc.so.0.0.0"
+   ],
+   "evidence": "",
+   "cve_precision": "version_branch",
+   "cve_count": 1,
+   "cve_status": "ok",
+   "max_cvss": 7.5,
+   "kev_count": 0
+  },
+  {
+   "library": "openssl",
+   "version": "1.0.0g",
+   "branch": "1.0.0",
+   "method": "banner",
+   "confidence": 0.98,
+   "arch": "arm_le",
+   "n_binaries": 2,
+   "n_binaries_disagreeing": 2,
+   "files": [
+    "lib/libssl.so.1.0.0",
+    "lib/libssl.so"
+   ],
+   "evidence": "OpenSSL 1.0.0g",
+   "cve_precision": "exact_version",
+   "cve_count": 59,
+   "cve_status": "ok",
+   "max_cvss": 9.8,
+   "kev_count": 0
+  },
+  {
+   "library": "zlib",
+   "version": "1.2.5",
+   "branch": "1.2",
+   "method": "banner",
+   "confidence": 0.98,
+   "arch": "arm_le",
+   "n_binaries": 2,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "bin/atop",
+    "lib/libz.so.1.2.5"
+   ],
+   "evidence": "deflate 1.2.5 Copyright",
+   "cve_precision": "exact_version",
+   "cve_count": 0,
+   "cve_status": "ok",
+   "max_cvss": 0.0,
+   "kev_count": 0
+  },
+  {
+   "library": "dropbear",
+   "version": "2012.55",
+   "branch": "2012.55",
+   "method": "banner",
+   "confidence": 0.98,
+   "arch": "arm_le",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "usr/bin/dropbear"
+   ],
+   "evidence": "dropbear_2012.55",
+   "cve_precision": "exact_version",
+   "cve_count": 15,
+   "cve_status": "ok",
+   "max_cvss": 9.8,
+   "kev_count": 0
+  },
+  {
+   "library": "libgcc",
+   "version": "",
+   "branch": "",
+   "method": "classifier",
+   "confidence": 0.9875,
+   "arch": "arm_le",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "lib/libgcc_s.so.1"
+   ],
+   "evidence": ""
+  },
+  {
+   "library": "libupnp",
+   "version": "1.6.6",
+   "branch": "1.6",
+   "method": "banner",
+   "confidence": 0.98,
+   "arch": "arm_le",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "lib/libupnp.so.3.0.5"
+   ],
+   "evidence": "Portable SDK for UPnP devices/1.6.6",
+   "cve_precision": "exact_version",
+   "cve_count": 4,
+   "cve_status": "ok",
+   "max_cvss": 10.0,
+   "kev_count": 0
+  },
+  {
+   "library": "sqlite",
+   "version": "",
+   "branch": "",
+   "method": "classifier",
+   "confidence": 0.99,
+   "arch": "arm_le",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "lib/libsqlite3.so.0.8.6"
+   ],
+   "evidence": ""
+  },
+  {
+   "library": "zlib",
+   "version": "1.1.4",
+   "branch": "1.1",
+   "method": "banner",
+   "confidence": 0.9,
+   "arch": "arm_le",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "usr/bin/httpd"
+   ],
+   "evidence": "inflate 1.1.4 Copyright",
+   "cve_precision": "exact_version",
+   "cve_count": 0,
+   "cve_status": "ok",
+   "max_cvss": 0.0,
+   "kev_count": 0
+  }
+ ]
+}

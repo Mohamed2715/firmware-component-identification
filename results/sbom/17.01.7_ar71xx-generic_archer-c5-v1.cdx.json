@@ -1,0 +1,2164 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-09-08T16:33:36+00:00",
+  "tools": [
+   {
+    "vendor": "SecIOT",
+    "name": "firmware-component-identification",
+    "version": "1.0"
+   }
+  ],
+  "component": {
+   "type": "firmware",
+   "bom-ref": "17.01.7_ar71xx-generic_archer-c5-v1",
+   "name": "archer-c5-v1",
+   "version": "17.01.7",
+   "publisher": "archer",
+   "properties": [
+    {
+     "name": "firmware:source",
+     "value": "openwrt"
+    },
+    {
+     "name": "firmware:sha256",
+     "value": "106d78c2dd8b66581901075ae8d0ffd84157d23c6ef7eeefd467104d22cf1348"
+    },
+    {
+     "name": "firmware:year",
+     "value": "2017"
+    }
+   ]
+  }
+ },
+ "components": [
+  {
+   "type": "library",
+   "bom-ref": "iptables@1.4.21",
+   "name": "iptables",
+   "version": "1.4.21",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "5"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ],
+   "cpe": "cpe:2.3:a:netfilter:iptables:1.4.21:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "procd@2018-01-22-9a4036fb",
+   "name": "procd",
+   "version": "2018-01-22-9a4036fb",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "5"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "libubox@2018-11-16-4382c76d",
+   "name": "libubox",
+   "version": "2018-11-16-4382c76d",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "3"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "libubus@2017-02-18-34c6e818",
+   "name": "libubus",
+   "version": "2017-02-18-34c6e818",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "3"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "fstools@2018-04-16-6609e98a",
+   "name": "fstools",
+   "version": "2018-04-16-6609e98a",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "2"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "libiwinfo@2016-09-21-fd9e17be",
+   "name": "libiwinfo",
+   "version": "2016-09-21-fd9e17be",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "2"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "lua@5.1.5",
+   "name": "lua",
+   "version": "5.1.5",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "banner"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.98"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "2"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    },
+    {
+     "name": "identification:evidence",
+     "value": "Lua 5.1.5  Copyright"
+    }
+   ],
+   "cpe": "cpe:2.3:a:lua:lua:5.1.5:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "busybox@1.25.1",
+   "name": "busybox",
+   "version": "1.25.1",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "banner"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.98"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    },
+    {
+     "name": "identification:evidence",
+     "value": "BusyBox v1.25.1"
+    }
+   ],
+   "cpe": "cpe:2.3:a:busybox:busybox:1.25.1:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "dnsmasq@2.78",
+   "name": "dnsmasq",
+   "version": "2.78",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ],
+   "cpe": "cpe:2.3:a:thekelleys:dnsmasq:2.78:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "dropbear@2017.75",
+   "name": "dropbear",
+   "version": "2017.75",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ],
+   "cpe": "cpe:2.3:a:dropbear_ssh_project:dropbear_ssh:2017.75:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "hostapd@2.7",
+   "name": "hostapd",
+   "version": "2.7",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "banner"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.90"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    },
+    {
+     "name": "identification:evidence",
+     "value": "hostapd v2.7"
+    }
+   ],
+   "cpe": "cpe:2.3:a:w1.fi:hostapd:2.7:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "jsonfilter@unknown",
+   "name": "jsonfilter",
+   "version": "unknown",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "libc@unknown",
+   "name": "libc",
+   "version": "unknown",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "libgcc@unknown",
+   "name": "libgcc",
+   "version": "unknown",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "libjson-c@0.12.1",
+   "name": "libjson-c",
+   "version": "0.12.1",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ],
+   "cpe": "cpe:2.3:a:json-c:json-c:0.12.1:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "libnl-tiny@0.1",
+   "name": "libnl-tiny",
+   "version": "0.1",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "libuci@2018-01-01-141b64ef",
+   "name": "libuci",
+   "version": "2018-01-01-141b64ef",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "musl@1.1.16",
+   "name": "musl",
+   "version": "1.1.16",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "banner"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.90"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    },
+    {
+     "name": "identification:evidence",
+     "value": "musl-1.1.16"
+    }
+   ],
+   "cpe": "cpe:2.3:a:musl-libc:musl:1.1.16:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "netifd@2017-01-25-650758b1",
+   "name": "netifd",
+   "version": "2017-01-25-650758b1",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.99"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "odhcp6c@unknown",
+   "name": "odhcp6c",
+   "version": "unknown",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "ppp@unknown",
+   "name": "ppp",
+   "version": "unknown",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "uhttpd@2018-11-28-cdfc902a",
+   "name": "uhttpd",
+   "version": "2018-11-28-cdfc902a",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  }
+ ],
+ "vulnerabilities": [
+  {
+   "bom-ref": "CVE-2012-2663/iptables@1.4.21",
+   "id": "CVE-2012-2663",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2012-2663"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "extensions/libxt_tcp.c in iptables through 1.4.21 does not match TCP SYN+FIN packets in --syn rules, which might allow remote attackers to bypass intended firewall restrictions via crafted packets.  NOTE: the CVE-2012-6638 fix makes this issue less relevant.",
+   "affects": [
+    {
+     "ref": "iptables@1.4.21"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-43519/lua@5.1.5",
+   "id": "CVE-2021-43519",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-43519"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Stack overflow in lua_resume of ldo.c in Lua Interpreter 5.1.0~5.4.4 allows attackers to perform a Denial of Service via a crafted script file.",
+   "affects": [
+    {
+     "ref": "lua@5.1.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2014-5461/lua@5.1.5",
+   "id": "CVE-2014-5461",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2014-5461"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.0,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "Buffer overflow in the vararg functions in ldo.c in Lua 5.1 through 5.2.x before 5.2.3 allows context-dependent attackers to cause a denial of service (crash) via a small number of arguments to a function with a large number of fixed arguments.",
+   "affects": [
+    {
+     "ref": "lua@5.1.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2018-1000517/busybox@1.25.1",
+   "id": "CVE-2018-1000517",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-1000517"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "BusyBox project BusyBox wget version prior to commit 8e2174e9bd836e53c8b9c6e00d1bc6e2a718686e contains a Buffer Overflow vulnerability in Busybox wget that can result in heap buffer overflow. This attack appear to be exploitable via network connectivity. This vulnerability appears to have been fixed",
+   "affects": [
+    {
+     "ref": "busybox@1.25.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2022-48174/busybox@1.25.1",
+   "id": "CVE-2022-48174",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-48174"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "There is a stack overflow vulnerability in ash.c:6030 in busybox before 1.35. In the environment of Internet of Vehicles, this vulnerability can be executed from command to arbitrary code execution.",
+   "affects": [
+    {
+     "ref": "busybox@1.25.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-16544/busybox@1.25.1",
+   "id": "CVE-2017-16544",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-16544"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.8,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "In the add_match function in libbb/lineedit.c in BusyBox through 1.27.2, the tab autocomplete feature of the shell, used to get a list of filenames in a directory, does not sanitize filenames and results in executing any escape sequence in the terminal. This could potentially result in code executio",
+   "affects": [
+    {
+     "ref": "busybox@1.25.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2022-28391/busybox@1.25.1",
+   "id": "CVE-2022-28391",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-28391"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.8,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "BusyBox through 1.35.0 allows remote attackers to execute arbitrary code if netstat is used to print a DNS PTR record's value to a VT compatible terminal. Alternatively, the attacker could choose to change the terminal's colors.",
+   "affects": [
+    {
+     "ref": "busybox@1.25.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2018-1000500/busybox@1.25.1",
+   "id": "CVE-2018-1000500",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-1000500"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Busybox contains a Missing SSL certificate validation vulnerability in The \"busybox wget\" applet that can result in arbitrary code execution. This attack appear to be exploitable via Simply download any file over HTTPS using \"busybox wget https://compromised-domain.com/important-file\".",
+   "affects": [
+    {
+     "ref": "busybox@1.25.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2018-20679/busybox@1.25.1",
+   "id": "CVE-2018-20679",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-20679"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "An issue was discovered in BusyBox before 1.30.0. An out of bounds read in udhcp components (consumed by the DHCP server, client, and relay) allows a remote attacker to leak sensitive information from the stack by sending a crafted DHCP message. This is related to verification in udhcp_get_option() ",
+   "affects": [
+    {
+     "ref": "busybox@1.25.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-5747/busybox@1.25.1",
+   "id": "CVE-2019-5747",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-5747"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "An issue was discovered in BusyBox through 1.30.0. An out of bounds read in udhcp components (consumed by the DHCP client, server, and/or relay) might allow a remote attacker to leak sensitive information from the stack by sending a crafted DHCP message. This is related to assurance of a 4-byte leng",
+   "affects": [
+    {
+     "ref": "busybox@1.25.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-42378/busybox@1.25.1",
+   "id": "CVE-2021-42378",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-42378"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.2,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A use-after-free in Busybox's awk applet leads to denial of service and possibly code execution when processing a crafted awk pattern in the getvar_i function",
+   "affects": [
+    {
+     "ref": "busybox@1.25.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-42379/busybox@1.25.1",
+   "id": "CVE-2021-42379",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-42379"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.2,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A use-after-free in Busybox's awk applet leads to denial of service and possibly code execution when processing a crafted awk pattern in the next_input_file function",
+   "affects": [
+    {
+     "ref": "busybox@1.25.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-42381/busybox@1.25.1",
+   "id": "CVE-2021-42381",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-42381"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.2,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A use-after-free in Busybox's awk applet leads to denial of service and possibly code execution when processing a crafted awk pattern in the hash_init function",
+   "affects": [
+    {
+     "ref": "busybox@1.25.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-42384/busybox@1.25.1",
+   "id": "CVE-2021-42384",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-42384"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.2,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A use-after-free in Busybox's awk applet leads to denial of service and possibly code execution when processing a crafted awk pattern in the handle_special function",
+   "affects": [
+    {
+     "ref": "busybox@1.25.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-42385/busybox@1.25.1",
+   "id": "CVE-2021-42385",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-42385"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.2,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A use-after-free in Busybox's awk applet leads to denial of service and possibly code execution when processing a crafted awk pattern in the evaluate function",
+   "affects": [
+    {
+     "ref": "busybox@1.25.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-42386/busybox@1.25.1",
+   "id": "CVE-2021-42386",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-42386"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.2,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A use-after-free in Busybox's awk applet leads to denial of service and possibly code execution when processing a crafted awk pattern in the nvalloc function",
+   "affects": [
+    {
+     "ref": "busybox@1.25.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2025-60876/busybox@1.25.1",
+   "id": "CVE-2025-60876",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-60876"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and other C0 control bytes in the HTTP request-target (path/query), allowing the request line to be split and attacker-controlled headers to be injected. To preserve the HTTP/1.1 request-line shape METHOD SP request-target SP HTTP/1.1, a raw s",
+   "affects": [
+    {
+     "ref": "busybox@1.25.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2015-9261/busybox@1.25.1",
+   "id": "CVE-2015-9261",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-9261"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "huft_build in archival/libarchive/decompress_gunzip.c in BusyBox before 1.27.2 misuses a pointer, causing segfaults and an application crash during an unzip operation on a specially crafted ZIP file.",
+   "affects": [
+    {
+     "ref": "busybox@1.25.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-42376/busybox@1.25.1",
+   "id": "CVE-2021-42376",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-42376"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A NULL pointer dereference in Busybox's hush applet leads to denial of service when processing a crafted shell command, due to missing validation after a \\x03 delimiter character. This may be used for DoS under very rare conditions of filtered command input.",
+   "affects": [
+    {
+     "ref": "busybox@1.25.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2025-46394/busybox@1.25.1",
+   "id": "CVE-2025-46394",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46394"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 3.2,
+     "severity": "low",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "In tar in BusyBox through 1.37.0, a TAR archive can have filenames hidden from a listing through the use of terminal escape sequences.",
+   "affects": [
+    {
+     "ref": "busybox@1.25.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2020-25681/dnsmasq@2.78",
+   "id": "CVE-2020-25681",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-25681"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A flaw was found in dnsmasq before version 2.83. A heap-based buffer overflow was discovered in the way RRSets are sorted before validating with DNSSEC data. An attacker on the network, who can forge DNS replies such as that they are accepted as valid, could use this flaw to cause a buffer overflow ",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.78"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2020-25682/dnsmasq@2.78",
+   "id": "CVE-2020-25682",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-25682"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A flaw was found in dnsmasq before 2.83. A buffer overflow vulnerability was discovered in the way dnsmasq extract names from DNS packets before validating them with DNSSEC data. An attacker on the network, who can create valid DNS replies, could use this flaw to cause an overflow with arbitrary dat",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.78"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-15107/dnsmasq@2.78",
+   "id": "CVE-2017-15107",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-15107"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A vulnerability was found in the implementation of DNSSEC in Dnsmasq up to and including 2.78. Wildcard synthesized NSEC records could be improperly interpreted to prove the non-existence of hostnames that actually exist.",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.78"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2022-0934/dnsmasq@2.78",
+   "id": "CVE-2022-0934",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0934"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A single-byte, non-arbitrary write/use-after-free flaw was found in dnsmasq. This flaw allows an attacker who sends a crafted packet processed by dnsmasq, potentially causing a denial of service.",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.78"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2023-28450/dnsmasq@2.78",
+   "id": "CVE-2023-28450",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-28450"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "An issue was discovered in Dnsmasq before 2.90. The default maximum EDNS.0 UDP packet size was set to 4096 but should be 1232 because of DNS Flag Day 2020.",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.78"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2023-50387/dnsmasq@2.78",
+   "id": "CVE-2023-50387",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-50387"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Certain DNSSEC aspects of the DNS protocol (in RFC 4033, 4034, 4035, 6840, and related RFCs) allow remote attackers to cause a denial of service (CPU consumption) via one or more DNSSEC responses, aka the \"KeyTrap\" issue. One of the concerns is that, when there is a zone with many DNSKEY and RRSIG r",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.78"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2020-25683/dnsmasq@2.78",
+   "id": "CVE-2020-25683",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-25683"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.9,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A flaw was found in dnsmasq before version 2.83. A heap-based buffer overflow was discovered in dnsmasq when DNSSEC is enabled and before it validates the received DNS entries. A remote attacker, who can create valid DNS replies, could use this flaw to cause an overflow in a heap-allocated memory. T",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.78"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2020-25687/dnsmasq@2.78",
+   "id": "CVE-2020-25687",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-25687"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.9,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A flaw was found in dnsmasq before version 2.83. A heap-based buffer overflow was discovered in dnsmasq when DNSSEC is enabled and before it validates the received DNS entries. This flaw allows a remote attacker, who can create valid DNS replies, to cause an overflow in a heap-allocated memory. This",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.78"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2026-12725/dnsmasq@2.78",
+   "id": "CVE-2026-12725",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12725"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.9,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A heap-based buffer overflow was found in dnsmasq. When DNSSEC validation and\nquery logging are both enabled, logging of DS or DNSKEY replies containing\nunsupported algorithm or digest types can cause dnsmasq to write past the end\nof an internal logging buffer. A remote attacker able to supply such ",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.78"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2026-12969/dnsmasq@2.78",
+   "id": "CVE-2026-12969",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12969"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.3,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "An out-of-bounds read vulnerability exists in dnsmasq's find_soa() function in src/rfc1035.c. When parsing NS section records, extract_name() is called with extrabytes=0, failing to validate that 10 additional bytes exist for fixed-length DNS record fields. A remote attacker controlling a DNS zone c",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.78"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-3448/dnsmasq@2.78",
+   "id": "CVE-2021-3448",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3448"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 4.0,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A flaw was found in dnsmasq in versions before 2.85. When configured to use a specific server for a given network interface, dnsmasq uses a fixed port while forwarding queries. An attacker on the network, able to find the outgoing port used by dnsmasq, only needs to guess the random transmission ID ",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.78"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-14834/dnsmasq@2.78",
+   "id": "CVE-2019-14834",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-14834"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 3.7,
+     "severity": "low",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A vulnerability was found in dnsmasq before version 2.81, where the memory leak allows remote attackers to cause a denial of service (memory consumption) via vectors involving DHCP response creation.",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.78"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2020-25684/dnsmasq@2.78",
+   "id": "CVE-2020-25684",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-25684"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 3.7,
+     "severity": "low",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A flaw was found in dnsmasq before version 2.83. When getting a reply from a forwarded query, dnsmasq checks in the forward.c:reply_query() if the reply destination address/port is used by the pending forwarded queries. However, it does not use the address/port to retrieve the exact forwarded query,",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.78"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2020-25685/dnsmasq@2.78",
+   "id": "CVE-2020-25685",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-25685"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 3.7,
+     "severity": "low",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A flaw was found in dnsmasq before version 2.83. When getting a reply from a forwarded query, dnsmasq checks in forward.c:reply_query(), which is the forwarded query that matches the reply, by only using a weak hash of the query name. Due to the weak hash (CRC32 when dnsmasq is compiled without DNSS",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.78"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2020-25686/dnsmasq@2.78",
+   "id": "CVE-2020-25686",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-25686"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 3.7,
+     "severity": "low",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A flaw was found in dnsmasq before version 2.83. When receiving a query, dnsmasq does not check for an existing pending request for the same name and forwards a new request. By default, a maximum of 150 pending queries can be sent to upstream servers, so there can be at most 150 queries for the same",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.78"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-9078/dropbear@2017.75",
+   "id": "CVE-2017-9078",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-9078"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.8,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The server in Dropbear before 2017.75 might allow post-authentication root remote code execution because of a double free in cleanup of TCP listeners when the -a option is enabled.",
+   "affects": [
+    {
+     "ref": "dropbear@2017.75"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2020-36254/dropbear@2017.75",
+   "id": "CVE-2020-36254",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-36254"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "scp.c in Dropbear before 2020.79 mishandles the filename of . or an empty filename, a related issue to CVE-2018-20685.",
+   "affects": [
+    {
+     "ref": "dropbear@2017.75"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-36369/dropbear@2017.75",
+   "id": "CVE-2021-36369",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-36369"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "An issue was discovered in Dropbear through 2020.81. Due to a non-RFC-compliant check of the available authentication methods in the client-side SSH code, it is possible for an SSH server to change the login process in its favor. This attack can bypass additional security measures such as FIDO2 toke",
+   "affects": [
+    {
+     "ref": "dropbear@2017.75"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2023-48795/dropbear@2017.75",
+   "id": "CVE-2023-48795",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-48795"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.9,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The SSH transport protocol with certain OpenSSH extensions, found in OpenSSH before 9.6 and other products, allows remote attackers to bypass integrity checks such that some packets are omitted (from the extension negotiation message), and a client and server may consequently end up with a connectio",
+   "affects": [
+    {
+     "ref": "dropbear@2017.75"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2018-15599/dropbear@2017.75",
+   "id": "CVE-2018-15599",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-15599"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.3,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The recv_msg_userauth_request function in svr-auth.c in Dropbear through 2018.76 is prone to a user enumeration vulnerability because username validity affects how fields in SSH_MSG_USERAUTH messages are handled, a similar issue to CVE-2018-15473 in an unrelated codebase.",
+   "affects": [
+    {
+     "ref": "dropbear@2017.75"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-12953/dropbear@2017.75",
+   "id": "CVE-2019-12953",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-12953"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.3,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Dropbear 2011.54 through 2018.76 has an inconsistent failure delay that may lead to revealing valid usernames, a different issue than CVE-2018-15599.",
+   "affects": [
+    {
+     "ref": "dropbear@2017.75"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-9079/dropbear@2017.75",
+   "id": "CVE-2017-9079",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-9079"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 4.7,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Dropbear before 2017.75 might allow local users to read certain files as root, if the file has the authorized_keys file format with a command= option. This occurs because ~/.ssh/authorized_keys is read with root privileges and symlinks are followed.",
+   "affects": [
+    {
+     "ref": "dropbear@2017.75"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2022-23303/hostapd@2.7",
+   "id": "CVE-2022-23303",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-23303"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of SAE in hostapd before 2.10 and wpa_supplicant before 2.10 are vulnerable to side channel attacks as a result of cache access patterns. NOTE: this issue exists because of an incomplete fix for CVE-2019-9494.",
+   "affects": [
+    {
+     "ref": "hostapd@2.7"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2022-23304/hostapd@2.7",
+   "id": "CVE-2022-23304",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-23304"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-pwd in hostapd before 2.10 and wpa_supplicant before 2.10 are vulnerable to side-channel attacks as a result of cache access patterns. NOTE: this issue exists because of an incomplete fix for CVE-2019-9495.",
+   "affects": [
+    {
+     "ref": "hostapd@2.7"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9497/hostapd@2.7",
+   "id": "CVE-2019-9497",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9497"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-PWD in hostapd EAP Server and wpa_supplicant EAP Peer do not validate the scalar and element values in EAP-pwd-Commit. This vulnerability may allow an attacker to complete EAP-PWD authentication without knowing the password. However, unless the crypto library does not impl",
+   "affects": [
+    {
+     "ref": "hostapd@2.7"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9498/hostapd@2.7",
+   "id": "CVE-2019-9498",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9498"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-PWD in hostapd EAP Server, when built against a crypto library missing explicit validation on imported elements, do not validate the scalar and element values in EAP-pwd-Commit. An attacker may be able to use invalid scalar/element values to complete authentication, gainin",
+   "affects": [
+    {
+     "ref": "hostapd@2.7"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9499/hostapd@2.7",
+   "id": "CVE-2019-9499",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9499"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-PWD in wpa_supplicant EAP Peer, when built against a crypto library missing explicit validation on imported elements, do not validate the scalar and element values in EAP-pwd-Commit. An attacker may complete authentication, session key and control of the data connection wi",
+   "affects": [
+    {
+     "ref": "hostapd@2.7"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9496/hostapd@2.7",
+   "id": "CVE-2019-9496",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9496"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "An invalid authentication sequence could result in the hostapd process terminating due to missing state validation steps when processing the SAE confirm message when in hostapd/AP mode. All version of hostapd with SAE support are vulnerable. An attacker may force the hostapd process to terminate, pe",
+   "affects": [
+    {
+     "ref": "hostapd@2.7"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-16275/hostapd@2.7",
+   "id": "CVE-2019-16275",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-16275"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "hostapd before 2.10 and wpa_supplicant before 2.10 allow an incorrect indication of disconnection in certain situations because source address validation is mishandled. This is a denial of service that should have been prevented by PMF (aka management frame protection). The attacker must send a craf",
+   "affects": [
+    {
+     "ref": "hostapd@2.7"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2022-37660/hostapd@2.7",
+   "id": "CVE-2022-37660",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-37660"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "In hostapd 2.10 and earlier, the PKEX code remains active even after a successful PKEX association. An attacker that successfully bootstrapped public keys with another entity using PKEX in the past, will be able to subvert a future bootstrapping by passively observing public keys, re-using the encry",
+   "affects": [
+    {
+     "ref": "hostapd@2.7"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2026-58374/hostapd@2.7",
+   "id": "CVE-2026-58374",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58374"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "In hostapd before 2.12, a missing bounds check in AP-mode Wi-Fi 7 (IEEE 802.11be) Multi-Link Operation (MLO) association request processing allows an unauthenticated attacker within wireless range to send a crafted management frame containing a malformed Multi-Link Element or Per-STA Profile subelem",
+   "affects": [
+    {
+     "ref": "hostapd@2.7"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9494/hostapd@2.7",
+   "id": "CVE-2019-9494",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9494"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.9,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of SAE in hostapd and wpa_supplicant are vulnerable to side channel attacks as a result of observable timing differences and cache access patterns. An attacker may be able to gain leaked information from a side channel attack that can be used for full password recovery. Both host",
+   "affects": [
+    {
+     "ref": "hostapd@2.7"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-11555/hostapd@2.7",
+   "id": "CVE-2019-11555",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-11555"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.9,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The EAP-pwd implementation in hostapd (EAP server) before 2.8 and wpa_supplicant (EAP peer) before 2.8 does not validate fragmentation reassembly state properly for a case where an unexpected fragment could be received. This could result in process termination due to a NULL pointer dereference (deni",
+   "affects": [
+    {
+     "ref": "hostapd@2.7"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-13377/hostapd@2.7",
+   "id": "CVE-2019-13377",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-13377"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.9,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of SAE and EAP-pwd in hostapd and wpa_supplicant 2.x through 2.8 are vulnerable to side-channel attacks as a result of observable timing differences and cache access patterns when Brainpool curves are used. An attacker may be able to gain leaked information from a side-channel at",
+   "affects": [
+    {
+     "ref": "hostapd@2.7"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9495/hostapd@2.7",
+   "id": "CVE-2019-9495",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9495"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 3.7,
+     "severity": "low",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-PWD in hostapd and wpa_supplicant are vulnerable to side-channel attacks as a result of cache access patterns. All versions of hostapd and wpa_supplicant with EAP-PWD support are vulnerable. The ability to install and execute applications is necessary for a successful atta",
+   "affects": [
+    {
+     "ref": "hostapd@2.7"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2025-24912/hostapd@2.7",
+   "id": "CVE-2025-24912",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-24912"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 3.7,
+     "severity": "low",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "hostapd fails to process crafted RADIUS packets properly. When hostapd authenticates wi-fi devices with RADIUS authentication, an attacker in the position between the hostapd and the RADIUS server may inject crafted RADIUS packets and force RADIUS authentications to fail.",
+   "affects": [
+    {
+     "ref": "hostapd@2.7"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2020-12762/libjson-c@0.12.1",
+   "id": "CVE-2020-12762",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-12762"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.8,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "json-c through 0.14 has an integer overflow and out-of-bounds write via a large JSON file, as demonstrated by printbuf_memappend.",
+   "affects": [
+    {
+     "ref": "libjson-c@0.12.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2013-6370/libjson-c@0.12.1",
+   "id": "CVE-2013-6370",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2013-6370"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.0,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "Buffer overflow in the printbuf APIs in json-c before 0.12 allows remote attackers to cause a denial of service via unspecified vectors.",
+   "affects": [
+    {
+     "ref": "libjson-c@0.12.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2013-6371/libjson-c@0.12.1",
+   "id": "CVE-2013-6371",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2013-6371"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.0,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "The hash functionality in json-c before 0.12 allows context-dependent attackers to cause a denial of service (CPU consumption) via crafted JSON data, involving collisions.",
+   "affects": [
+    {
+     "ref": "libjson-c@0.12.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-14697/musl@1.1.16",
+   "id": "CVE-2019-14697",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-14697"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "musl libc through 1.1.23 has an x87 floating-point stack adjustment imbalance, related to the math/i386/ directory. In some cases, use of this library could introduce out-of-bounds writes that are not present in an application's source code.",
+   "affects": [
+    {
+     "ref": "musl@1.1.16"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2025-26519/musl@1.1.16",
+   "id": "CVE-2025-26519",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-26519"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "musl libc 0.9.13 through 1.2.5 before 1.2.6 has an out-of-bounds write vulnerability when an attacker can trigger iconv conversion of untrusted EUC-KR text to UTF-8.",
+   "affects": [
+    {
+     "ref": "musl@1.1.16"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2020-28928/musl@1.1.16",
+   "id": "CVE-2020-28928",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-28928"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "In musl libc through 1.2.1, wcsnrtombs mishandles particular combinations of destination buffer size and source character limit, as demonstrated by an invalid write access (buffer overflow).",
+   "affects": [
+    {
+     "ref": "musl@1.1.16"
+    }
+   ],
+   "properties": []
+  }
+ ]
+}

@@ -1,0 +1,1331 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-09-08T16:34:24+00:00",
+  "tools": [
+   {
+    "vendor": "SecIOT",
+    "name": "firmware-component-identification",
+    "version": "1.0"
+   }
+  ],
+  "component": {
+   "type": "firmware",
+   "bom-ref": "tplink_tl-wr840n_v2_150701",
+   "name": "tl-wr840n_v2",
+   "version": "2015",
+   "publisher": "tp-link",
+   "properties": [
+    {
+     "name": "firmware:source",
+     "value": "tplink"
+    },
+    {
+     "name": "firmware:sha256",
+     "value": "e6e2714961d58b02af61bb24d32dbe6969abc11f49d3424f44cc60763f9d5927"
+    },
+    {
+     "name": "firmware:year",
+     "value": "2015"
+    }
+   ]
+  }
+ },
+ "components": [
+  {
+   "type": "library",
+   "bom-ref": "iptables@1.6.2",
+   "name": "iptables",
+   "version": "1.6.2",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.92"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "2"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ],
+   "cpe": "cpe:2.3:a:netfilter:iptables:1.6.2:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "dropbear@2012.55",
+   "name": "dropbear",
+   "version": "2012.55",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "banner"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.98"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    },
+    {
+     "name": "identification:evidence",
+     "value": "dropbear_2012.55"
+    }
+   ],
+   "cpe": "cpe:2.3:a:dropbear_ssh_project:dropbear_ssh:2012.55:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "hostapd@0.5",
+   "name": "hostapd",
+   "version": "0.5",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "banner"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.98"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    },
+    {
+     "name": "identification:evidence",
+     "value": "hostapd v0.5"
+    }
+   ],
+   "cpe": "cpe:2.3:a:w1.fi:hostapd:0.5:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "libc@unknown",
+   "name": "libc",
+   "version": "unknown",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.60"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "libgcc@unknown",
+   "name": "libgcc",
+   "version": "unknown",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.98"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "ppp@unknown",
+   "name": "ppp",
+   "version": "unknown",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.55"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "wpa_supplicant@0.5",
+   "name": "wpa_supplicant",
+   "version": "0.5",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "banner"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.98"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    },
+    {
+     "name": "identification:evidence",
+     "value": "wpa_supplicant v0.5"
+    }
+   ],
+   "cpe": "cpe:2.3:a:w1.fi:wpa_supplicant:0.5:*:*:*:*:*:*:*"
+  }
+ ],
+ "vulnerabilities": [
+  {
+   "bom-ref": "CVE-2016-7406/dropbear@2012.55",
+   "id": "CVE-2016-7406",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-7406"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Format string vulnerability in Dropbear SSH before 2016.74 allows remote attackers to execute arbitrary code via format string specifiers in the (1) username or (2) host argument.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2016-7407/dropbear@2012.55",
+   "id": "CVE-2016-7407",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-7407"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The dropbearconvert command in Dropbear SSH before 2016.74 allows attackers to execute arbitrary code via a crafted OpenSSH key file.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2016-7408/dropbear@2012.55",
+   "id": "CVE-2016-7408",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-7408"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.8,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The dbclient in Dropbear SSH before 2016.74 allows remote attackers to execute arbitrary code via a crafted (1) -m or (2) -c argument.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-9078/dropbear@2012.55",
+   "id": "CVE-2017-9078",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-9078"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.8,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The server in Dropbear before 2017.75 might allow post-authentication root remote code execution because of a double free in cleanup of TCP listeners when the -a option is enabled.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2020-36254/dropbear@2012.55",
+   "id": "CVE-2020-36254",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-36254"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "scp.c in Dropbear before 2020.79 mishandles the filename of . or an empty filename, a related issue to CVE-2018-20685.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-36369/dropbear@2012.55",
+   "id": "CVE-2021-36369",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-36369"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "An issue was discovered in Dropbear through 2020.81. Due to a non-RFC-compliant check of the available authentication methods in the client-side SSH code, it is possible for an SSH server to change the login process in its favor. This attack can bypass additional security measures such as FIDO2 toke",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2016-3116/dropbear@2012.55",
+   "id": "CVE-2016-3116",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-3116"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.4,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "CRLF injection vulnerability in Dropbear SSH before 2016.72 allows remote authenticated users to bypass intended shell-command restrictions via crafted X11 forwarding data.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2023-48795/dropbear@2012.55",
+   "id": "CVE-2023-48795",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-48795"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.9,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The SSH transport protocol with certain OpenSSH extensions, found in OpenSSH before 9.6 and other products, allows remote attackers to bypass integrity checks such that some packets are omitted (from the extension negotiation message), and a client and server may consequently end up with a connectio",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2016-7409/dropbear@2012.55",
+   "id": "CVE-2016-7409",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-7409"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The dbclient and server in Dropbear SSH before 2016.74, when compiled with DEBUG_TRACE, allows local users to read process memory via the -v argument, related to a failed remote ident.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2018-15599/dropbear@2012.55",
+   "id": "CVE-2018-15599",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-15599"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.3,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The recv_msg_userauth_request function in svr-auth.c in Dropbear through 2018.76 is prone to a user enumeration vulnerability because username validity affects how fields in SSH_MSG_USERAUTH messages are handled, a similar issue to CVE-2018-15473 in an unrelated codebase.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-2659/dropbear@2012.55",
+   "id": "CVE-2017-2659",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-2659"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.3,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "It was found that dropbear before version 2013.59 with GSSAPI leaks whether given username is valid or invalid. When an invalid username is given, the GSSAPI authentication failure was incorrectly counted towards the maximum allowed number of password attempts.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-12953/dropbear@2012.55",
+   "id": "CVE-2019-12953",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-12953"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.3,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Dropbear 2011.54 through 2018.76 has an inconsistent failure delay that may lead to revealing valid usernames, a different issue than CVE-2018-15599.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2013-4421/dropbear@2012.55",
+   "id": "CVE-2013-4421",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2013-4421"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.0,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "The buf_decompress function in packet.c in Dropbear SSH Server before 2013.59 allows remote attackers to cause a denial of service (memory consumption) via a compressed packet that has a large size when it is decompressed.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2013-4434/dropbear@2012.55",
+   "id": "CVE-2013-4434",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2013-4434"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.0,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "Dropbear SSH Server before 2013.59 generates error messages for a failed logon attempt with different time delays depending on whether the user account exists, which allows remote attackers to discover valid usernames.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-9079/dropbear@2012.55",
+   "id": "CVE-2017-9079",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-9079"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 4.7,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Dropbear before 2017.75 might allow local users to read certain files as root, if the file has the authorized_keys file format with a command= option. This occurs because ~/.ssh/authorized_keys is read with root privileges and symlinks are followed.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2022-23303/hostapd@0.5",
+   "id": "CVE-2022-23303",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-23303"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of SAE in hostapd before 2.10 and wpa_supplicant before 2.10 are vulnerable to side channel attacks as a result of cache access patterns. NOTE: this issue exists because of an incomplete fix for CVE-2019-9494.",
+   "affects": [
+    {
+     "ref": "hostapd@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2022-23304/hostapd@0.5",
+   "id": "CVE-2022-23304",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-23304"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-pwd in hostapd before 2.10 and wpa_supplicant before 2.10 are vulnerable to side-channel attacks as a result of cache access patterns. NOTE: this issue exists because of an incomplete fix for CVE-2019-9495.",
+   "affects": [
+    {
+     "ref": "hostapd@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9497/hostapd@0.5",
+   "id": "CVE-2019-9497",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9497"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-PWD in hostapd EAP Server and wpa_supplicant EAP Peer do not validate the scalar and element values in EAP-pwd-Commit. This vulnerability may allow an attacker to complete EAP-PWD authentication without knowing the password. However, unless the crypto library does not impl",
+   "affects": [
+    {
+     "ref": "hostapd@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9498/hostapd@0.5",
+   "id": "CVE-2019-9498",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9498"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-PWD in hostapd EAP Server, when built against a crypto library missing explicit validation on imported elements, do not validate the scalar and element values in EAP-pwd-Commit. An attacker may be able to use invalid scalar/element values to complete authentication, gainin",
+   "affects": [
+    {
+     "ref": "hostapd@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9499/hostapd@0.5",
+   "id": "CVE-2019-9499",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9499"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-PWD in wpa_supplicant EAP Peer, when built against a crypto library missing explicit validation on imported elements, do not validate the scalar and element values in EAP-pwd-Commit. An attacker may complete authentication, session key and control of the data connection wi",
+   "affects": [
+    {
+     "ref": "hostapd@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2016-10743/hostapd@0.5",
+   "id": "CVE-2016-10743",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-10743"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "hostapd before 2.6 does not prevent use of the low-quality PRNG that is reached by an os_random() function call.",
+   "affects": [
+    {
+     "ref": "hostapd@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9496/hostapd@0.5",
+   "id": "CVE-2019-9496",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9496"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "An invalid authentication sequence could result in the hostapd process terminating due to missing state validation steps when processing the SAE confirm message when in hostapd/AP mode. All version of hostapd with SAE support are vulnerable. An attacker may force the hostapd process to terminate, pe",
+   "affects": [
+    {
+     "ref": "hostapd@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-10064/hostapd@0.5",
+   "id": "CVE-2019-10064",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-10064"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "hostapd before 2.6, in EAP mode, makes calls to the rand() and random() standard library functions without any preceding srand() or srandom() call, which results in inappropriate use of deterministic values. This was fixed in conjunction with CVE-2016-10743.",
+   "affects": [
+    {
+     "ref": "hostapd@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2020-12695/hostapd@0.5",
+   "id": "CVE-2020-12695",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-12695"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The Open Connectivity Foundation UPnP specification before 2020-04-17 does not forbid the acceptance of a subscription request with a delivery URL on a different network segment than the fully qualified event-subscription URL, aka the CallStranger issue.",
+   "affects": [
+    {
+     "ref": "hostapd@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-16275/hostapd@0.5",
+   "id": "CVE-2019-16275",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-16275"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "hostapd before 2.10 and wpa_supplicant before 2.10 allow an incorrect indication of disconnection in certain situations because source address validation is mishandled. This is a denial of service that should have been prevented by PMF (aka management frame protection). The attacker must send a craf",
+   "affects": [
+    {
+     "ref": "hostapd@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2022-37660/hostapd@0.5",
+   "id": "CVE-2022-37660",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-37660"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "In hostapd 2.10 and earlier, the PKEX code remains active even after a successful PKEX association. An attacker that successfully bootstrapped public keys with another entity using PKEX in the past, will be able to subvert a future bootstrapping by passively observing public keys, re-using the encry",
+   "affects": [
+    {
+     "ref": "hostapd@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2026-58374/hostapd@0.5",
+   "id": "CVE-2026-58374",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58374"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "In hostapd before 2.12, a missing bounds check in AP-mode Wi-Fi 7 (IEEE 802.11be) Multi-Link Operation (MLO) association request processing allows an unauthenticated attacker within wireless range to send a crafted management frame containing a malformed Multi-Link Element or Per-STA Profile subelem",
+   "affects": [
+    {
+     "ref": "hostapd@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9494/hostapd@0.5",
+   "id": "CVE-2019-9494",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9494"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.9,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of SAE in hostapd and wpa_supplicant are vulnerable to side channel attacks as a result of observable timing differences and cache access patterns. An attacker may be able to gain leaked information from a side channel attack that can be used for full password recovery. Both host",
+   "affects": [
+    {
+     "ref": "hostapd@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-11555/hostapd@0.5",
+   "id": "CVE-2019-11555",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-11555"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.9,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The EAP-pwd implementation in hostapd (EAP server) before 2.8 and wpa_supplicant (EAP peer) before 2.8 does not validate fragmentation reassembly state properly for a case where an unexpected fragment could be received. This could result in process termination due to a NULL pointer dereference (deni",
+   "affects": [
+    {
+     "ref": "hostapd@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2015-8041/hostapd@0.5",
+   "id": "CVE-2015-8041",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-8041"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.0,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "Multiple integer overflows in the NDEF record parser in hostapd before 2.5 and wpa_supplicant before 2.5 allow remote attackers to cause a denial of service (process crash or infinite loop) via a large payload length field value in an (1) WPS or (2) P2P NFC NDEF record, which triggers an out-of-boun",
+   "affects": [
+    {
+     "ref": "hostapd@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9495/hostapd@0.5",
+   "id": "CVE-2019-9495",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9495"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 3.7,
+     "severity": "low",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-PWD in hostapd and wpa_supplicant are vulnerable to side-channel attacks as a result of cache access patterns. All versions of hostapd and wpa_supplicant with EAP-PWD support are vulnerable. The ability to install and execute applications is necessary for a successful atta",
+   "affects": [
+    {
+     "ref": "hostapd@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2025-24912/hostapd@0.5",
+   "id": "CVE-2025-24912",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-24912"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 3.7,
+     "severity": "low",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "hostapd fails to process crafted RADIUS packets properly. When hostapd authenticates wi-fi devices with RADIUS authentication, an attacker in the position between the hostapd and the RADIUS server may inject crafted RADIUS packets and force RADIUS authentications to fail.",
+   "affects": [
+    {
+     "ref": "hostapd@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2022-23303/wpa_supplicant@0.5",
+   "id": "CVE-2022-23303",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-23303"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of SAE in hostapd before 2.10 and wpa_supplicant before 2.10 are vulnerable to side channel attacks as a result of cache access patterns. NOTE: this issue exists because of an incomplete fix for CVE-2019-9494.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2022-23304/wpa_supplicant@0.5",
+   "id": "CVE-2022-23304",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-23304"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-pwd in hostapd before 2.10 and wpa_supplicant before 2.10 are vulnerable to side-channel attacks as a result of cache access patterns. NOTE: this issue exists because of an incomplete fix for CVE-2019-9495.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9497/wpa_supplicant@0.5",
+   "id": "CVE-2019-9497",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9497"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-PWD in hostapd EAP Server and wpa_supplicant EAP Peer do not validate the scalar and element values in EAP-pwd-Commit. This vulnerability may allow an attacker to complete EAP-PWD authentication without knowing the password. However, unless the crypto library does not impl",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9498/wpa_supplicant@0.5",
+   "id": "CVE-2019-9498",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9498"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-PWD in hostapd EAP Server, when built against a crypto library missing explicit validation on imported elements, do not validate the scalar and element values in EAP-pwd-Commit. An attacker may be able to use invalid scalar/element values to complete authentication, gainin",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9499/wpa_supplicant@0.5",
+   "id": "CVE-2019-9499",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9499"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-PWD in wpa_supplicant EAP Peer, when built against a crypto library missing explicit validation on imported elements, do not validate the scalar and element values in EAP-pwd-Commit. An attacker may complete authentication, session key and control of the data connection wi",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9496/wpa_supplicant@0.5",
+   "id": "CVE-2019-9496",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9496"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "An invalid authentication sequence could result in the hostapd process terminating due to missing state validation steps when processing the SAE confirm message when in hostapd/AP mode. All version of hostapd with SAE support are vulnerable. An attacker may force the hostapd process to terminate, pe",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-16275/wpa_supplicant@0.5",
+   "id": "CVE-2019-16275",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-16275"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "hostapd before 2.10 and wpa_supplicant before 2.10 allow an incorrect indication of disconnection in certain situations because source address validation is mishandled. This is a denial of service that should have been prevented by PMF (aka management frame protection). The attacker must send a craf",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2023-52160/wpa_supplicant@0.5",
+   "id": "CVE-2023-52160",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-52160"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementation of PEAP in wpa_supplicant through 2.10 allows authentication bypass. For a successful attack, wpa_supplicant must be configured to not verify the network's TLS certificate during Phase 1 authentication, and an eap_peap_decrypt vulnerability can then be abused to skip Phase 2 authe",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9494/wpa_supplicant@0.5",
+   "id": "CVE-2019-9494",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9494"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.9,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of SAE in hostapd and wpa_supplicant are vulnerable to side channel attacks as a result of observable timing differences and cache access patterns. An attacker may be able to gain leaked information from a side channel attack that can be used for full password recovery. Both host",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-11555/wpa_supplicant@0.5",
+   "id": "CVE-2019-11555",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-11555"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.9,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The EAP-pwd implementation in hostapd (EAP server) before 2.8 and wpa_supplicant (EAP peer) before 2.8 does not validate fragmentation reassembly state properly for a case where an unexpected fragment could be received. This could result in process termination due to a NULL pointer dereference (deni",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2015-8041/wpa_supplicant@0.5",
+   "id": "CVE-2015-8041",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-8041"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.0,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "Multiple integer overflows in the NDEF record parser in hostapd before 2.5 and wpa_supplicant before 2.5 allow remote attackers to cause a denial of service (process crash or infinite loop) via a large payload length field value in an (1) WPS or (2) P2P NFC NDEF record, which triggers an out-of-boun",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@0.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9495/wpa_supplicant@0.5",
+   "id": "CVE-2019-9495",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9495"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 3.7,
+     "severity": "low",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-PWD in hostapd and wpa_supplicant are vulnerable to side-channel attacks as a result of cache access patterns. All versions of hostapd and wpa_supplicant with EAP-PWD support are vulnerable. The ability to install and execute applications is necessary for a successful atta",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@0.5"
+    }
+   ],
+   "properties": []
+  }
+ ]
+}

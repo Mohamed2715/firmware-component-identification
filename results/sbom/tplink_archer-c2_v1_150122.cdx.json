@@ -1,0 +1,1386 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-09-08T16:34:09+00:00",
+  "tools": [
+   {
+    "vendor": "SecIOT",
+    "name": "firmware-component-identification",
+    "version": "1.0"
+   }
+  ],
+  "component": {
+   "type": "firmware",
+   "bom-ref": "tplink_archer-c2_v1_150122",
+   "name": "archer-c2_v1",
+   "version": "2015",
+   "publisher": "tp-link",
+   "properties": [
+    {
+     "name": "firmware:source",
+     "value": "tplink"
+    },
+    {
+     "name": "firmware:sha256",
+     "value": "8fb6b355d32538bff2e89520cd830ab034208c7c393850e9cf814c7be42b386d"
+    },
+    {
+     "name": "firmware:year",
+     "value": "2015"
+    }
+   ]
+  }
+ },
+ "components": [
+  {
+   "type": "library",
+   "bom-ref": "libc@unknown",
+   "name": "libc",
+   "version": "unknown",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.67"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "8"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_le"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "libupnp@1.3.1",
+   "name": "libupnp",
+   "version": "1.3.1",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "banner"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.90"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "2"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_le"
+    },
+    {
+     "name": "identification:evidence",
+     "value": "Portable SDK for UPnP devices/1.3.1"
+    }
+   ],
+   "cpe": "cpe:2.3:a:libupnp_project:libupnp:1.3.1:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "busybox@1.19.2",
+   "name": "busybox",
+   "version": "1.19.2",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "banner"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.98"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_le"
+    },
+    {
+     "name": "identification:evidence",
+     "value": "BusyBox v1.19.2"
+    }
+   ],
+   "cpe": "cpe:2.3:a:busybox:busybox:1.19.2:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "dropbear@2012.55",
+   "name": "dropbear",
+   "version": "2012.55",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "banner"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.98"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_le"
+    },
+    {
+     "name": "identification:evidence",
+     "value": "dropbear_2012.55"
+    }
+   ],
+   "cpe": "cpe:2.3:a:dropbear_ssh_project:dropbear_ssh:2012.55:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "iptables@1.4.21",
+   "name": "iptables",
+   "version": "1.4.21",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.86"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_le"
+    }
+   ],
+   "cpe": "cpe:2.3:a:netfilter:iptables:1.4.21:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "libupnp@1.6.19",
+   "name": "libupnp",
+   "version": "1.6.19",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "banner"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.98"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_le"
+    },
+    {
+     "name": "identification:evidence",
+     "value": "Portable SDK for UPnP devices/1.6.19"
+    }
+   ],
+   "cpe": "cpe:2.3:a:libupnp_project:libupnp:1.6.19:*:*:*:*:*:*:*"
+  }
+ ],
+ "vulnerabilities": [
+  {
+   "bom-ref": "CVE-2012-5958/libupnp@1.3.1",
+   "id": "CVE-2012-5958",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2012-5958"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 10.0,
+     "severity": "high",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "Stack-based buffer overflow in the unique_service_name function in ssdp/ssdp_server.c in the SSDP parser in the portable SDK for UPnP Devices (aka libupnp, formerly the Intel SDK for UPnP devices) before 1.6.18 allows remote attackers to execute arbitrary code via a UDP packet with a crafted string ",
+   "affects": [
+    {
+     "ref": "libupnp@1.3.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2012-5961/libupnp@1.3.1",
+   "id": "CVE-2012-5961",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2012-5961"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 10.0,
+     "severity": "high",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "Stack-based buffer overflow in the unique_service_name function in ssdp/ssdp_server.c in the SSDP parser in the portable SDK for UPnP Devices (aka libupnp, formerly the Intel SDK for UPnP devices) 1.3.1 allows remote attackers to execute arbitrary code via a long UDN (aka device) field in a UDP pack",
+   "affects": [
+    {
+     "ref": "libupnp@1.3.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2016-8863/libupnp@1.3.1",
+   "id": "CVE-2016-8863",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-8863"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Heap-based buffer overflow in the create_url_list function in gena/gena_device.c in Portable UPnP SDK (aka libupnp) before 1.6.21 allows remote attackers to cause a denial of service (crash) or possibly execute arbitrary code via a valid URI followed by an invalid one in the CALLBACK header of an SU",
+   "affects": [
+    {
+     "ref": "libupnp@1.3.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2016-6255/libupnp@1.3.1",
+   "id": "CVE-2016-6255",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-6255"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Portable UPnP SDK (aka libupnp) before 1.6.21 allows remote attackers to write to arbitrary files in the webroot via a POST request without a registered handler.",
+   "affects": [
+    {
+     "ref": "libupnp@1.3.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2020-13848/libupnp@1.3.1",
+   "id": "CVE-2020-13848",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-13848"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Portable UPnP SDK (aka libupnp) 1.12.1 and earlier allows remote attackers to cause a denial of service (crash) via a crafted SSDP message due to a NULL pointer dereference in the functions FindServiceControlURLPath and FindServiceEventURLPath in genlib/service_table/service_table.c.",
+   "affects": [
+    {
+     "ref": "libupnp@1.3.1"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2016-2148/busybox@1.19.2",
+   "id": "CVE-2016-2148",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-2148"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Heap-based buffer overflow in the DHCP client (udhcpc) in BusyBox before 1.25.0 allows remote attackers to have unspecified impact via vectors involving OPTION_6RD parsing.",
+   "affects": [
+    {
+     "ref": "busybox@1.19.2"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2018-1000517/busybox@1.19.2",
+   "id": "CVE-2018-1000517",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-1000517"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "BusyBox project BusyBox wget version prior to commit 8e2174e9bd836e53c8b9c6e00d1bc6e2a718686e contains a Buffer Overflow vulnerability in Busybox wget that can result in heap buffer overflow. This attack appear to be exploitable via network connectivity. This vulnerability appears to have been fixed",
+   "affects": [
+    {
+     "ref": "busybox@1.19.2"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2022-48174/busybox@1.19.2",
+   "id": "CVE-2022-48174",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-48174"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "There is a stack overflow vulnerability in ash.c:6030 in busybox before 1.35. In the environment of Internet of Vehicles, this vulnerability can be executed from command to arbitrary code execution.",
+   "affects": [
+    {
+     "ref": "busybox@1.19.2"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-16544/busybox@1.19.2",
+   "id": "CVE-2017-16544",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-16544"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.8,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "In the add_match function in libbb/lineedit.c in BusyBox through 1.27.2, the tab autocomplete feature of the shell, used to get a list of filenames in a directory, does not sanitize filenames and results in executing any escape sequence in the terminal. This could potentially result in code executio",
+   "affects": [
+    {
+     "ref": "busybox@1.19.2"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2022-28391/busybox@1.19.2",
+   "id": "CVE-2022-28391",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-28391"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.8,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "BusyBox through 1.35.0 allows remote attackers to execute arbitrary code if netstat is used to print a DNS PTR record's value to a VT compatible terminal. Alternatively, the attacker could choose to change the terminal's colors.",
+   "affects": [
+    {
+     "ref": "busybox@1.19.2"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2018-1000500/busybox@1.19.2",
+   "id": "CVE-2018-1000500",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-1000500"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Busybox contains a Missing SSL certificate validation vulnerability in The \"busybox wget\" applet that can result in arbitrary code execution. This attack appear to be exploitable via Simply download any file over HTTPS using \"busybox wget https://compromised-domain.com/important-file\".",
+   "affects": [
+    {
+     "ref": "busybox@1.19.2"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2016-6301/busybox@1.19.2",
+   "id": "CVE-2016-6301",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-6301"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The recv_and_process_client_pkt function in networking/ntpd.c in busybox allows remote attackers to cause a denial of service (CPU and bandwidth consumption) via a forged NTP packet, which triggers a communication loop.",
+   "affects": [
+    {
+     "ref": "busybox@1.19.2"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2016-2147/busybox@1.19.2",
+   "id": "CVE-2016-2147",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-2147"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Integer overflow in the DHCP client (udhcpc) in BusyBox before 1.25.0 allows remote attackers to cause a denial of service (crash) via a malformed RFC1035-encoded domain name, which triggers an out-of-bounds heap write.",
+   "affects": [
+    {
+     "ref": "busybox@1.19.2"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2011-5325/busybox@1.19.2",
+   "id": "CVE-2011-5325",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2011-5325"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Directory traversal vulnerability in the BusyBox implementation of tar before 1.22.0 v5 allows remote attackers to point to files outside the current working directory via a symlink.",
+   "affects": [
+    {
+     "ref": "busybox@1.19.2"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2018-20679/busybox@1.19.2",
+   "id": "CVE-2018-20679",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-20679"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "An issue was discovered in BusyBox before 1.30.0. An out of bounds read in udhcp components (consumed by the DHCP server, client, and relay) allows a remote attacker to leak sensitive information from the stack by sending a crafted DHCP message. This is related to verification in udhcp_get_option() ",
+   "affects": [
+    {
+     "ref": "busybox@1.19.2"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-5747/busybox@1.19.2",
+   "id": "CVE-2019-5747",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-5747"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "An issue was discovered in BusyBox through 1.30.0. An out of bounds read in udhcp components (consumed by the DHCP client, server, and/or relay) might allow a remote attacker to leak sensitive information from the stack by sending a crafted DHCP message. This is related to assurance of a 4-byte leng",
+   "affects": [
+    {
+     "ref": "busybox@1.19.2"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2013-1813/busybox@1.19.2",
+   "id": "CVE-2013-1813",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2013-1813"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.2,
+     "severity": "high",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "util-linux/mdev.c in BusyBox before 1.21.0 uses 0777 permissions for parent directories when creating nested directories under /dev/, which allows local users to have unknown impact and attack vectors.",
+   "affects": [
+    {
+     "ref": "busybox@1.19.2"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-42378/busybox@1.19.2",
+   "id": "CVE-2021-42378",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-42378"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.2,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A use-after-free in Busybox's awk applet leads to denial of service and possibly code execution when processing a crafted awk pattern in the getvar_i function",
+   "affects": [
+    {
+     "ref": "busybox@1.19.2"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-42379/busybox@1.19.2",
+   "id": "CVE-2021-42379",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-42379"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.2,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A use-after-free in Busybox's awk applet leads to denial of service and possibly code execution when processing a crafted awk pattern in the next_input_file function",
+   "affects": [
+    {
+     "ref": "busybox@1.19.2"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-42384/busybox@1.19.2",
+   "id": "CVE-2021-42384",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-42384"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.2,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A use-after-free in Busybox's awk applet leads to denial of service and possibly code execution when processing a crafted awk pattern in the handle_special function",
+   "affects": [
+    {
+     "ref": "busybox@1.19.2"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-42385/busybox@1.19.2",
+   "id": "CVE-2021-42385",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-42385"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.2,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A use-after-free in Busybox's awk applet leads to denial of service and possibly code execution when processing a crafted awk pattern in the evaluate function",
+   "affects": [
+    {
+     "ref": "busybox@1.19.2"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-42386/busybox@1.19.2",
+   "id": "CVE-2021-42386",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-42386"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.2,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A use-after-free in Busybox's awk applet leads to denial of service and possibly code execution when processing a crafted awk pattern in the nvalloc function",
+   "affects": [
+    {
+     "ref": "busybox@1.19.2"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2011-2716/busybox@1.19.2",
+   "id": "CVE-2011-2716",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2011-2716"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.8,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "The DHCP client (udhcpc) in BusyBox before 1.20.0 allows remote DHCP servers to execute arbitrary commands via shell metacharacters in the (1) HOST_NAME, (2) DOMAIN_NAME, (3) NIS_DOMAIN, and (4) TFTP_SERVER_NAME host name options.",
+   "affects": [
+    {
+     "ref": "busybox@1.19.2"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2025-60876/busybox@1.19.2",
+   "id": "CVE-2025-60876",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-60876"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and other C0 control bytes in the HTTP request-target (path/query), allowing the request line to be split and attacker-controlled headers to be injected. To preserve the HTTP/1.1 request-line shape METHOD SP request-target SP HTTP/1.1, a raw s",
+   "affects": [
+    {
+     "ref": "busybox@1.19.2"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2014-9645/busybox@1.19.2",
+   "id": "CVE-2014-9645",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2014-9645"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The add_probe function in modutils/modprobe.c in BusyBox before 1.23.0 allows local users to bypass intended restrictions on loading kernel modules via a / (slash) character in a module name, as demonstrated by an \"ifconfig /usbserial up\" command or a \"mount -t /snd_pcm none /\" command.",
+   "affects": [
+    {
+     "ref": "busybox@1.19.2"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2015-9261/busybox@1.19.2",
+   "id": "CVE-2015-9261",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-9261"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "huft_build in archival/libarchive/decompress_gunzip.c in BusyBox before 1.27.2 misuses a pointer, causing segfaults and an application crash during an unzip operation on a specially crafted ZIP file.",
+   "affects": [
+    {
+     "ref": "busybox@1.19.2"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-42376/busybox@1.19.2",
+   "id": "CVE-2021-42376",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-42376"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A NULL pointer dereference in Busybox's hush applet leads to denial of service when processing a crafted shell command, due to missing validation after a \\x03 delimiter character. This may be used for DoS under very rare conditions of filtered command input.",
+   "affects": [
+    {
+     "ref": "busybox@1.19.2"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2025-46394/busybox@1.19.2",
+   "id": "CVE-2025-46394",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46394"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 3.2,
+     "severity": "low",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "In tar in BusyBox through 1.37.0, a TAR archive can have filenames hidden from a listing through the use of terminal escape sequences.",
+   "affects": [
+    {
+     "ref": "busybox@1.19.2"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2016-7406/dropbear@2012.55",
+   "id": "CVE-2016-7406",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-7406"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Format string vulnerability in Dropbear SSH before 2016.74 allows remote attackers to execute arbitrary code via format string specifiers in the (1) username or (2) host argument.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2016-7407/dropbear@2012.55",
+   "id": "CVE-2016-7407",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-7407"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The dropbearconvert command in Dropbear SSH before 2016.74 allows attackers to execute arbitrary code via a crafted OpenSSH key file.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2016-7408/dropbear@2012.55",
+   "id": "CVE-2016-7408",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-7408"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.8,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The dbclient in Dropbear SSH before 2016.74 allows remote attackers to execute arbitrary code via a crafted (1) -m or (2) -c argument.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-9078/dropbear@2012.55",
+   "id": "CVE-2017-9078",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-9078"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.8,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The server in Dropbear before 2017.75 might allow post-authentication root remote code execution because of a double free in cleanup of TCP listeners when the -a option is enabled.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2020-36254/dropbear@2012.55",
+   "id": "CVE-2020-36254",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-36254"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "scp.c in Dropbear before 2020.79 mishandles the filename of . or an empty filename, a related issue to CVE-2018-20685.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-36369/dropbear@2012.55",
+   "id": "CVE-2021-36369",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-36369"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "An issue was discovered in Dropbear through 2020.81. Due to a non-RFC-compliant check of the available authentication methods in the client-side SSH code, it is possible for an SSH server to change the login process in its favor. This attack can bypass additional security measures such as FIDO2 toke",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2016-3116/dropbear@2012.55",
+   "id": "CVE-2016-3116",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-3116"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.4,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "CRLF injection vulnerability in Dropbear SSH before 2016.72 allows remote authenticated users to bypass intended shell-command restrictions via crafted X11 forwarding data.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2023-48795/dropbear@2012.55",
+   "id": "CVE-2023-48795",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-48795"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.9,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The SSH transport protocol with certain OpenSSH extensions, found in OpenSSH before 9.6 and other products, allows remote attackers to bypass integrity checks such that some packets are omitted (from the extension negotiation message), and a client and server may consequently end up with a connectio",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2016-7409/dropbear@2012.55",
+   "id": "CVE-2016-7409",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-7409"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The dbclient and server in Dropbear SSH before 2016.74, when compiled with DEBUG_TRACE, allows local users to read process memory via the -v argument, related to a failed remote ident.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2018-15599/dropbear@2012.55",
+   "id": "CVE-2018-15599",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-15599"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.3,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The recv_msg_userauth_request function in svr-auth.c in Dropbear through 2018.76 is prone to a user enumeration vulnerability because username validity affects how fields in SSH_MSG_USERAUTH messages are handled, a similar issue to CVE-2018-15473 in an unrelated codebase.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-2659/dropbear@2012.55",
+   "id": "CVE-2017-2659",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-2659"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.3,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "It was found that dropbear before version 2013.59 with GSSAPI leaks whether given username is valid or invalid. When an invalid username is given, the GSSAPI authentication failure was incorrectly counted towards the maximum allowed number of password attempts.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-12953/dropbear@2012.55",
+   "id": "CVE-2019-12953",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-12953"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.3,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Dropbear 2011.54 through 2018.76 has an inconsistent failure delay that may lead to revealing valid usernames, a different issue than CVE-2018-15599.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2013-4421/dropbear@2012.55",
+   "id": "CVE-2013-4421",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2013-4421"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.0,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "The buf_decompress function in packet.c in Dropbear SSH Server before 2013.59 allows remote attackers to cause a denial of service (memory consumption) via a compressed packet that has a large size when it is decompressed.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2013-4434/dropbear@2012.55",
+   "id": "CVE-2013-4434",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2013-4434"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.0,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "Dropbear SSH Server before 2013.59 generates error messages for a failed logon attempt with different time delays depending on whether the user account exists, which allows remote attackers to discover valid usernames.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-9079/dropbear@2012.55",
+   "id": "CVE-2017-9079",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-9079"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 4.7,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Dropbear before 2017.75 might allow local users to read certain files as root, if the file has the authorized_keys file format with a command= option. This occurs because ~/.ssh/authorized_keys is read with root privileges and symlinks are followed.",
+   "affects": [
+    {
+     "ref": "dropbear@2012.55"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2012-2663/iptables@1.4.21",
+   "id": "CVE-2012-2663",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2012-2663"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "extensions/libxt_tcp.c in iptables through 1.4.21 does not match TCP SYN+FIN packets in --syn rules, which might allow remote attackers to bypass intended firewall restrictions via crafted packets.  NOTE: the CVE-2012-6638 fix makes this issue less relevant.",
+   "affects": [
+    {
+     "ref": "iptables@1.4.21"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2016-8863/libupnp@1.6.19",
+   "id": "CVE-2016-8863",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-8863"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Heap-based buffer overflow in the create_url_list function in gena/gena_device.c in Portable UPnP SDK (aka libupnp) before 1.6.21 allows remote attackers to cause a denial of service (crash) or possibly execute arbitrary code via a valid URI followed by an invalid one in the CALLBACK header of an SU",
+   "affects": [
+    {
+     "ref": "libupnp@1.6.19"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2016-6255/libupnp@1.6.19",
+   "id": "CVE-2016-6255",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-6255"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Portable UPnP SDK (aka libupnp) before 1.6.21 allows remote attackers to write to arbitrary files in the webroot via a POST request without a registered handler.",
+   "affects": [
+    {
+     "ref": "libupnp@1.6.19"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2020-13848/libupnp@1.6.19",
+   "id": "CVE-2020-13848",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-13848"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Portable UPnP SDK (aka libupnp) 1.12.1 and earlier allows remote attackers to cause a denial of service (crash) via a crafted SSDP message due to a NULL pointer dereference in the functions FindServiceControlURLPath and FindServiceEventURLPath in genlib/service_table/service_table.c.",
+   "affects": [
+    {
+     "ref": "libupnp@1.6.19"
+    }
+   ],
+   "properties": []
+  }
+ ]
+}

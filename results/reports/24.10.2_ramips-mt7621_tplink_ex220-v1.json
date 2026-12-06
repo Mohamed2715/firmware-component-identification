@@ -1,0 +1,413 @@
+{
+ "image_id": "24.10.2_ramips-mt7621_tplink_ex220-v1",
+ "metadata": {
+  "image_id": "24.10.2_ramips-mt7621_tplink_ex220-v1",
+  "source": "openwrt",
+  "vendor": "tplink",
+  "device": "tplink_ex220-v1",
+  "release": "24.10.2",
+  "target": "ramips/mt7621",
+  "architecture": "mipsel",
+  "year": 2024,
+  "filename": "24.10.2_ramips-mt7621_tplink_ex220-v1.bin",
+  "url": "https://downloads.openwrt.org/releases/24.10.2/targets/ramips/mt7621/openwrt-24.10.2-ramips-mt7621-tplink_ex220-v1-squashfs-sysupgrade.bin",
+  "manifest_file": "openwrt-24.10.2-ramips-mt7621.manifest",
+  "size_bytes": 7602764,
+  "sha256": "5c7415984e4c58b043b64764a83d500e1d91591f640c18b9848413e42d0fe8ae",
+  "downloaded_at": "2026-09-08T14:31:11+00:00"
+ },
+ "n_binaries": 163,
+ "n_stripped": 99,
+ "n_components": 21,
+ "by_banner": 1,
+ "by_classifier": 20,
+ "totals": {
+  "cves": 7,
+  "critical": 1,
+  "high": 0,
+  "kev": 0
+ },
+ "components": [
+  {
+   "library": "libubox",
+   "version": "2024.12.19",
+   "branch": "2024.12",
+   "method": "classifier",
+   "confidence": 1.0,
+   "arch": "mips_le",
+   "n_binaries": 4,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "usr/bin/jshn",
+    "lib/libubox.so.20240329",
+    "lib/libblobmsg_json.so.20240329",
+    "lib/libjson_script.so.20240329"
+   ],
+   "evidence": "",
+   "cve_precision": "version_branch",
+   "cve_count": 0,
+   "cve_status": "no_cpe_mapping",
+   "max_cvss": 0.0,
+   "kev_count": 0
+  },
+  {
+   "library": "procd",
+   "version": "2024.12.22",
+   "branch": "2024.12",
+   "method": "classifier",
+   "confidence": 1.0,
+   "arch": "mips_le",
+   "n_binaries": 4,
+   "n_binaries_disagreeing": 2,
+   "files": [
+    "sbin/init",
+    "sbin/procd",
+    "sbin/upgraded",
+    "lib/libsetlbf.so"
+   ],
+   "evidence": "",
+   "cve_precision": "version_branch",
+   "cve_count": 0,
+   "cve_status": "no_cpe_mapping",
+   "max_cvss": 0.0,
+   "kev_count": 0
+  },
+  {
+   "library": "fstools",
+   "version": "2024.07.14",
+   "branch": "2024.07",
+   "method": "classifier",
+   "confidence": 1.0,
+   "arch": "mips_le",
+   "n_binaries": 3,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "sbin/mount_root",
+    "sbin/jffs2reset",
+    "lib/libfstools.so"
+   ],
+   "evidence": "",
+   "cve_precision": "version_branch",
+   "cve_count": 0,
+   "cve_status": "no_cpe_mapping",
+   "max_cvss": 0.0,
+   "kev_count": 0
+  },
+  {
+   "library": "mbedtls",
+   "version": "3.6.3-r1",
+   "branch": "3.6.3-r1",
+   "method": "classifier",
+   "confidence": 1.0,
+   "arch": "mips_le",
+   "n_binaries": 3,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "usr/lib/libmbedx509.so.3.6.3",
+    "usr/lib/libmbedtls.so.3.6.3",
+    "usr/lib/libmbedcrypto.so.3.6.3"
+   ],
+   "evidence": "",
+   "cve_precision": "version_branch",
+   "cve_count": 0,
+   "cve_status": "ok",
+   "max_cvss": 0.0,
+   "kev_count": 0
+  },
+  {
+   "library": "libubus",
+   "version": "2023-06-05-f787c97b",
+   "branch": "2023-06-05-f787c97b",
+   "method": "classifier",
+   "confidence": 1.0,
+   "arch": "mips_le",
+   "n_binaries": 2,
+   "n_binaries_disagreeing": 1,
+   "files": [
+    "sbin/ubusd",
+    "bin/ubus"
+   ],
+   "evidence": "",
+   "cve_precision": "version_branch",
+   "cve_count": 0,
+   "cve_status": "no_cpe_mapping",
+   "max_cvss": 0.0,
+   "kev_count": 0
+  },
+  {
+   "library": "libuci",
+   "version": "2025.01.20",
+   "branch": "2025.01",
+   "method": "classifier",
+   "confidence": 0.995,
+   "arch": "mips_le",
+   "n_binaries": 2,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "sbin/uci",
+    "lib/libuci.so.20250120"
+   ],
+   "evidence": "",
+   "cve_precision": "version_branch",
+   "cve_count": 0,
+   "cve_status": "no_cpe_mapping",
+   "max_cvss": 0.0,
+   "kev_count": 0
+  },
+  {
+   "library": "busybox",
+   "version": "1.36.1",
+   "branch": "1.36",
+   "method": "banner",
+   "confidence": 0.98,
+   "arch": "mips_le",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "bin/busybox"
+   ],
+   "evidence": "BusyBox v1.36.1",
+   "cve_precision": "exact_version",
+   "cve_count": 7,
+   "cve_status": "ok",
+   "max_cvss": 9.8,
+   "kev_count": 0
+  },
+  {
+   "library": "dnsmasq",
+   "version": "2.90-r4",
+   "branch": "2.90-r4",
+   "method": "classifier",
+   "confidence": 1.0,
+   "arch": "mips_le",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "usr/sbin/dnsmasq"
+   ],
+   "evidence": "",
+   "cve_precision": "version_branch",
+   "cve_count": 0,
+   "cve_status": "ok",
+   "max_cvss": 0.0,
+   "kev_count": 0
+  },
+  {
+   "library": "dropbear",
+   "version": "2024.86-r1",
+   "branch": "2024.86-r1",
+   "method": "classifier",
+   "confidence": 1.0,
+   "arch": "mips_le",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "usr/sbin/dropbear"
+   ],
+   "evidence": "",
+   "cve_precision": "version_branch",
+   "cve_count": 0,
+   "cve_status": "ok",
+   "max_cvss": 0.0,
+   "kev_count": 0
+  },
+  {
+   "library": "jsonfilter",
+   "version": "",
+   "branch": "",
+   "method": "classifier",
+   "confidence": 1.0,
+   "arch": "mips_le",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "usr/bin/jsonfilter"
+   ],
+   "evidence": ""
+  },
+  {
+   "library": "libc",
+   "version": "",
+   "branch": "",
+   "method": "classifier",
+   "confidence": 1.0,
+   "arch": "mips_le",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "lib/libc.so"
+   ],
+   "evidence": ""
+  },
+  {
+   "library": "libgcc",
+   "version": "",
+   "branch": "",
+   "method": "classifier",
+   "confidence": 1.0,
+   "arch": "mips_le",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "lib/libgcc_s.so.1"
+   ],
+   "evidence": ""
+  },
+  {
+   "library": "libiwinfo",
+   "version": "2024.10.20",
+   "branch": "2024.10",
+   "method": "classifier",
+   "confidence": 0.9625,
+   "arch": "mips_le",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "usr/lib/libiwinfo.so.20230701"
+   ],
+   "evidence": "",
+   "cve_precision": "version_branch",
+   "cve_count": 0,
+   "cve_status": "no_cpe_mapping",
+   "max_cvss": 0.0,
+   "kev_count": 0
+  },
+  {
+   "library": "libjson-c",
+   "version": "0.18-r1",
+   "branch": "0.18-r1",
+   "method": "classifier",
+   "confidence": 1.0,
+   "arch": "mips_le",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "usr/lib/libjson-c.so.5.4.0"
+   ],
+   "evidence": "",
+   "cve_precision": "version_branch",
+   "cve_count": 0,
+   "cve_status": "ok",
+   "max_cvss": 0.0,
+   "kev_count": 0
+  },
+  {
+   "library": "libnl-tiny",
+   "version": "2025.03.19",
+   "branch": "2025.03",
+   "method": "classifier",
+   "confidence": 1.0,
+   "arch": "mips_le",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "usr/lib/libnl-tiny.so.1"
+   ],
+   "evidence": "",
+   "cve_precision": "version_branch",
+   "cve_count": 0,
+   "cve_status": "no_cpe_mapping",
+   "max_cvss": 0.0,
+   "kev_count": 0
+  },
+  {
+   "library": "libustream",
+   "version": "2024.07.28",
+   "branch": "2024.07",
+   "method": "classifier",
+   "confidence": 0.995,
+   "arch": "mips_le",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "lib/libustream-ssl.so"
+   ],
+   "evidence": "",
+   "cve_precision": "version_branch",
+   "cve_count": 0,
+   "cve_status": "no_cpe_mapping",
+   "max_cvss": 0.0,
+   "kev_count": 0
+  },
+  {
+   "library": "netifd",
+   "version": "2025.05.23",
+   "branch": "2025.05",
+   "method": "classifier",
+   "confidence": 0.9875,
+   "arch": "mips_le",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "sbin/netifd"
+   ],
+   "evidence": "",
+   "cve_precision": "version_branch",
+   "cve_count": 0,
+   "cve_status": "no_cpe_mapping",
+   "max_cvss": 0.0,
+   "kev_count": 0
+  },
+  {
+   "library": "odhcp6c",
+   "version": "",
+   "branch": "",
+   "method": "classifier",
+   "confidence": 1.0,
+   "arch": "mips_le",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "usr/sbin/odhcp6c"
+   ],
+   "evidence": ""
+  },
+  {
+   "library": "ppp",
+   "version": "",
+   "branch": "",
+   "method": "classifier",
+   "confidence": 0.9675,
+   "arch": "mips_le",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "usr/sbin/pppd"
+   ],
+   "evidence": ""
+  },
+  {
+   "library": "ucode",
+   "version": "",
+   "branch": "",
+   "method": "classifier",
+   "confidence": 0.985,
+   "arch": "mips_le",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "usr/bin/ucode"
+   ],
+   "evidence": ""
+  },
+  {
+   "library": "uhttpd",
+   "version": "2023.06.25",
+   "branch": "2023.06",
+   "method": "classifier",
+   "confidence": 1.0,
+   "arch": "mips_le",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "usr/sbin/uhttpd"
+   ],
+   "evidence": "",
+   "cve_precision": "version_branch",
+   "cve_count": 0,
+   "cve_status": "no_cpe_mapping",
+   "max_cvss": 0.0,
+   "kev_count": 0
+  }
+ ]
+}

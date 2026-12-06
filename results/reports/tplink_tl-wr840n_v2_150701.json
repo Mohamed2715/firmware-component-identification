@@ -1,0 +1,151 @@
+{
+ "image_id": "tplink_tl-wr840n_v2_150701",
+ "metadata": {
+  "image_id": "tplink_tl-wr840n_v2_150701",
+  "source": "tplink",
+  "vendor": "tp-link",
+  "device": "tl-wr840n_v2",
+  "release": "2015",
+  "target": "vendor",
+  "architecture": "unknown",
+  "year": 2015,
+  "filename": "tplink_tl-wr840n_v2_150701.bin",
+  "url": "https://static.tp-link.com/res/down/soft/TL-WR840N_V2_150701.zip",
+  "manifest_file": "",
+  "size_bytes": 4063744,
+  "sha256": "e6e2714961d58b02af61bb24d32dbe6969abc11f49d3424f44cc60763f9d5927",
+  "downloaded_at": "2026-09-08T14:36:30+00:00"
+ },
+ "n_binaries": 148,
+ "n_stripped": 81,
+ "n_components": 7,
+ "by_banner": 3,
+ "by_classifier": 4,
+ "totals": {
+  "cves": 44,
+  "critical": 6,
+  "high": 15,
+  "kev": 0
+ },
+ "components": [
+  {
+   "library": "iptables",
+   "version": "1.6.2",
+   "branch": "1.6",
+   "method": "classifier",
+   "confidence": 0.915,
+   "arch": "mips_be",
+   "n_binaries": 2,
+   "n_binaries_disagreeing": 1,
+   "files": [
+    "lib/libip6tc.so.0.0.0",
+    "lib/libip4tc.so.0.0.0"
+   ],
+   "evidence": "",
+   "cve_precision": "version_branch",
+   "cve_count": 0,
+   "cve_status": "ok",
+   "max_cvss": 0.0,
+   "kev_count": 0
+  },
+  {
+   "library": "dropbear",
+   "version": "2012.55",
+   "branch": "2012.55",
+   "method": "banner",
+   "confidence": 0.98,
+   "arch": "mips_be",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "usr/sbin/dropbearmulti"
+   ],
+   "evidence": "dropbear_2012.55",
+   "cve_precision": "exact_version",
+   "cve_count": 15,
+   "cve_status": "ok",
+   "max_cvss": 9.8,
+   "kev_count": 0
+  },
+  {
+   "library": "hostapd",
+   "version": "0.5",
+   "branch": "0.5",
+   "method": "banner",
+   "confidence": 0.98,
+   "arch": "mips_be",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "sbin/hostapd"
+   ],
+   "evidence": "hostapd v0.5",
+   "cve_precision": "exact_version",
+   "cve_count": 17,
+   "cve_status": "ok",
+   "max_cvss": 9.8,
+   "kev_count": 0
+  },
+  {
+   "library": "libc",
+   "version": "",
+   "branch": "",
+   "method": "classifier",
+   "confidence": 0.6,
+   "arch": "mips_be",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "lib/libuClibc-0.9.30.so"
+   ],
+   "evidence": ""
+  },
+  {
+   "library": "libgcc",
+   "version": "",
+   "branch": "",
+   "method": "classifier",
+   "confidence": 0.9825,
+   "arch": "mips_be",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "lib/libgcc_s.so.1"
+   ],
+   "evidence": ""
+  },
+  {
+   "library": "ppp",
+   "version": "",
+   "branch": "",
+   "method": "classifier",
+   "confidence": 0.55,
+   "arch": "mips_be",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "usr/sbin/pppd"
+   ],
+   "evidence": ""
+  },
+  {
+   "library": "wpa_supplicant",
+   "version": "0.5",
+   "branch": "0.5",
+   "method": "banner",
+   "confidence": 0.98,
+   "arch": "mips_be",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "sbin/wpa_supplicant"
+   ],
+   "evidence": "wpa_supplicant v0.5",
+   "cve_precision": "exact_version",
+   "cve_count": 12,
+   "cve_status": "ok",
+   "max_cvss": 9.8,
+   "kev_count": 0
+  }
+ ]
+}

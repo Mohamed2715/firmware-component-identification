@@ -1,0 +1,150 @@
+{
+ "image_id": "tplink_archer-c50_v2_160801",
+ "metadata": {
+  "image_id": "tplink_archer-c50_v2_160801",
+  "source": "tplink",
+  "vendor": "tp-link",
+  "device": "archer-c50_v2",
+  "release": "2016",
+  "target": "vendor",
+  "architecture": "unknown",
+  "year": 2016,
+  "filename": "tplink_archer-c50_v2_160801.bin",
+  "url": "https://static.tp-link.com/Archer_C50(US)_V2_160801_1472173209786e.zip",
+  "manifest_file": "",
+  "size_bytes": 8126976,
+  "sha256": "f3836f0d458f50d0666801926039e9c76f3a11750074996f16b9ab8e7d0ad6ea",
+  "downloaded_at": "2026-09-08T14:35:06+00:00"
+ },
+ "n_binaries": 122,
+ "n_stripped": 65,
+ "n_components": 6,
+ "by_banner": 6,
+ "by_classifier": 0,
+ "totals": {
+  "cves": 72,
+  "critical": 11,
+  "high": 31,
+  "kev": 0
+ },
+ "components": [
+  {
+   "library": "uclibc",
+   "version": "0.9.33",
+   "branch": "0.9",
+   "method": "banner",
+   "confidence": 0.98,
+   "arch": "mips_be",
+   "n_binaries": 5,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "usr/sbin/xl2tpd",
+    "lib/libiw.so.29",
+    "lib/libuClibc-0.9.33.2.so",
+    "lib/libm-0.9.33.2.so",
+    "lib/libgcc_s.so.1"
+   ],
+   "evidence": "uClibc-0.9.33",
+   "cve_precision": "exact_version",
+   "cve_count": 2,
+   "cve_status": "ok",
+   "max_cvss": 9.6,
+   "kev_count": 0
+  },
+  {
+   "library": "busybox",
+   "version": "1.19.2",
+   "branch": "1.19",
+   "method": "banner",
+   "confidence": 0.98,
+   "arch": "mips_be",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "bin/busybox"
+   ],
+   "evidence": "BusyBox v1.19.2",
+   "cve_precision": "exact_version",
+   "cve_count": 23,
+   "cve_status": "ok",
+   "max_cvss": 9.8,
+   "kev_count": 0
+  },
+  {
+   "library": "dropbear",
+   "version": "2012.55",
+   "branch": "2012.55",
+   "method": "banner",
+   "confidence": 0.98,
+   "arch": "mips_be",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "usr/bin/dropbearmulti"
+   ],
+   "evidence": "dropbear_2012.55",
+   "cve_precision": "exact_version",
+   "cve_count": 15,
+   "cve_status": "ok",
+   "max_cvss": 9.8,
+   "kev_count": 0
+  },
+  {
+   "library": "hostapd",
+   "version": "0.5",
+   "branch": "0.5",
+   "method": "banner",
+   "confidence": 0.98,
+   "arch": "mips_be",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "usr/bin/hostapd"
+   ],
+   "evidence": "hostapd v0.5",
+   "cve_precision": "exact_version",
+   "cve_count": 17,
+   "cve_status": "ok",
+   "max_cvss": 9.8,
+   "kev_count": 0
+  },
+  {
+   "library": "libupnp",
+   "version": "1.6.19",
+   "branch": "1.6",
+   "method": "banner",
+   "confidence": 0.98,
+   "arch": "mips_be",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "lib/libupnp.so"
+   ],
+   "evidence": "Portable SDK for UPnP devices/1.6.19",
+   "cve_precision": "exact_version",
+   "cve_count": 3,
+   "cve_status": "ok",
+   "max_cvss": 9.8,
+   "kev_count": 0
+  },
+  {
+   "library": "wpa_supplicant",
+   "version": "0.5",
+   "branch": "0.5",
+   "method": "banner",
+   "confidence": 0.98,
+   "arch": "mips_be",
+   "n_binaries": 1,
+   "n_binaries_disagreeing": 0,
+   "files": [
+    "usr/bin/wpa_supplicant"
+   ],
+   "evidence": "wpa_supplicant v0.5",
+   "cve_precision": "exact_version",
+   "cve_count": 12,
+   "cve_status": "ok",
+   "max_cvss": 9.8,
+   "kev_count": 0
+  }
+ ]
+}

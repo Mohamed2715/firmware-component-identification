@@ -1,0 +1,1208 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-09-08T16:33:53+00:00",
+  "tools": [
+   {
+    "vendor": "SecIOT",
+    "name": "firmware-component-identification",
+    "version": "1.0"
+   }
+  ],
+  "component": {
+   "type": "firmware",
+   "bom-ref": "22.03.6_ath79-generic_tplink_re450-v3",
+   "name": "tplink_re450-v3",
+   "version": "22.03.6",
+   "publisher": "tplink",
+   "properties": [
+    {
+     "name": "firmware:source",
+     "value": "openwrt"
+    },
+    {
+     "name": "firmware:sha256",
+     "value": "bf37e80c338da8d75d0934bc58cfc3787742fde81733d98788b371f32e733ebf"
+    },
+    {
+     "name": "firmware:year",
+     "value": "2022"
+    }
+   ]
+  }
+ },
+ "components": [
+  {
+   "type": "library",
+   "bom-ref": "procd@2022-06-01-7a009685",
+   "name": "procd",
+   "version": "2022-06-01-7a009685",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "4"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "fstools@2022-06-02-93369be0",
+   "name": "fstools",
+   "version": "2022-06-02-93369be0",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "3"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "libubox@2022-05-15-d2223ef9",
+   "name": "libubox",
+   "version": "2022-05-15-d2223ef9",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.99"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "3"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "libubus@2022-06-01-2bebf93c",
+   "name": "libubus",
+   "version": "2022-06-01-2bebf93c",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "3"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "libiwinfo@2022-12-15-8d158096",
+   "name": "libiwinfo",
+   "version": "2022-12-15-8d158096",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "2"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "libuci@2021-10-22-f84f49f0",
+   "name": "libuci",
+   "version": "2021-10-22-f84f49f0",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "2"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "lua@5.1.5",
+   "name": "lua",
+   "version": "5.1.5",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "banner"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.98"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "2"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    },
+    {
+     "name": "identification:evidence",
+     "value": "Lua 5.1.5  Copyright"
+    }
+   ],
+   "cpe": "cpe:2.3:a:lua:lua:5.1.5:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "busybox@1.35.0",
+   "name": "busybox",
+   "version": "1.35.0",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "banner"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.98"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    },
+    {
+     "name": "identification:evidence",
+     "value": "BusyBox v1.35.0"
+    }
+   ],
+   "cpe": "cpe:2.3:a:busybox:busybox:1.35.0:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "dnsmasq@2.86",
+   "name": "dnsmasq",
+   "version": "2.86",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ],
+   "cpe": "cpe:2.3:a:thekelleys:dnsmasq:2.86:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "dropbear@2020.81",
+   "name": "dropbear",
+   "version": "2020.81",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ],
+   "cpe": "cpe:2.3:a:dropbear_ssh_project:dropbear_ssh:2020.81:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "hostapd@2022-01-16-cff80b4f",
+   "name": "hostapd",
+   "version": "2022-01-16-cff80b4f",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.98"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ],
+   "cpe": "cpe:2.3:a:w1.fi:hostapd:2022-01-16-cff80b4f:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "jsonfilter@unknown",
+   "name": "jsonfilter",
+   "version": "unknown",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "libc@unknown",
+   "name": "libc",
+   "version": "unknown",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "libgcc@unknown",
+   "name": "libgcc",
+   "version": "unknown",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "libjson-c@0.15",
+   "name": "libjson-c",
+   "version": "0.15",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ],
+   "cpe": "cpe:2.3:a:json-c:json-c:0.15:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "libnl-tiny@2020-08-05-c291088f",
+   "name": "libnl-tiny",
+   "version": "2020-08-05-c291088f",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "libustream@2022-01-16-868fd881",
+   "name": "libustream",
+   "version": "2022-01-16-868fd881",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "netifd@2022-08-25-76d2d41b",
+   "name": "netifd",
+   "version": "2022-08-25-76d2d41b",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "odhcp6c@unknown",
+   "name": "odhcp6c",
+   "version": "unknown",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "ppp@unknown",
+   "name": "ppp",
+   "version": "unknown",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "u-boot@2022.01",
+   "name": "u-boot",
+   "version": "2022.01",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "banner"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.90"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    },
+    {
+     "name": "identification:evidence",
+     "value": "U-Boot 2022.01"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "ucode@unknown",
+   "name": "ucode",
+   "version": "unknown",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "uhttpd@2023-06-25-34a8a74d",
+   "name": "uhttpd",
+   "version": "2023-06-25-34a8a74d",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "1.00"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  }
+ ],
+ "vulnerabilities": [
+  {
+   "bom-ref": "CVE-2021-43519/lua@5.1.5",
+   "id": "CVE-2021-43519",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-43519"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Stack overflow in lua_resume of ldo.c in Lua Interpreter 5.1.0~5.4.4 allows attackers to perform a Denial of Service via a crafted script file.",
+   "affects": [
+    {
+     "ref": "lua@5.1.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2014-5461/lua@5.1.5",
+   "id": "CVE-2014-5461",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2014-5461"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.0,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "Buffer overflow in the vararg functions in ldo.c in Lua 5.1 through 5.2.x before 5.2.3 allows context-dependent attackers to cause a denial of service (crash) via a small number of arguments to a function with a large number of fixed arguments.",
+   "affects": [
+    {
+     "ref": "lua@5.1.5"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2022-48174/busybox@1.35.0",
+   "id": "CVE-2022-48174",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-48174"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "There is a stack overflow vulnerability in ash.c:6030 in busybox before 1.35. In the environment of Internet of Vehicles, this vulnerability can be executed from command to arbitrary code execution.",
+   "affects": [
+    {
+     "ref": "busybox@1.35.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2022-28391/busybox@1.35.0",
+   "id": "CVE-2022-28391",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-28391"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.8,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "BusyBox through 1.35.0 allows remote attackers to execute arbitrary code if netstat is used to print a DNS PTR record's value to a VT compatible terminal. Alternatively, the attacker could choose to change the terminal's colors.",
+   "affects": [
+    {
+     "ref": "busybox@1.35.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2022-30065/busybox@1.35.0",
+   "id": "CVE-2022-30065",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-30065"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.8,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A use-after-free in Busybox 1.35-x's awk applet leads to denial of service and possibly code execution when processing a crafted awk pattern in the copyvar function.",
+   "affects": [
+    {
+     "ref": "busybox@1.35.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2025-60876/busybox@1.35.0",
+   "id": "CVE-2025-60876",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-60876"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "BusyBox wget thru 1.3.7 accepted raw CR (0x0D)/LF (0x0A) and other C0 control bytes in the HTTP request-target (path/query), allowing the request line to be split and attacker-controlled headers to be injected. To preserve the HTTP/1.1 request-line shape METHOD SP request-target SP HTTP/1.1, a raw s",
+   "affects": [
+    {
+     "ref": "busybox@1.35.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2025-46394/busybox@1.35.0",
+   "id": "CVE-2025-46394",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46394"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 3.2,
+     "severity": "low",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "In tar in BusyBox through 1.37.0, a TAR archive can have filenames hidden from a listing through the use of terminal escape sequences.",
+   "affects": [
+    {
+     "ref": "busybox@1.35.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-45951/dnsmasq@2.86",
+   "id": "CVE-2021-45951",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-45951"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Dnsmasq 2.86 has a heap-based buffer overflow in check_bad_address (called from check_for_bogus_wildcard and FuzzCheckForBogusWildcard). NOTE: the vendor's position is that CVE-2021-45951 through CVE-2021-45957 \"do not represent real vulnerabilities, to the best of our knowledge.",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.86"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-45952/dnsmasq@2.86",
+   "id": "CVE-2021-45952",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-45952"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Dnsmasq 2.86 has a heap-based buffer overflow in dhcp_reply (called from dhcp_packet and FuzzDhcp). NOTE: the vendor's position is that CVE-2021-45951 through CVE-2021-45957 \"do not represent real vulnerabilities, to the best of our knowledge.",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.86"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-45953/dnsmasq@2.86",
+   "id": "CVE-2021-45953",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-45953"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Dnsmasq 2.86 has a heap-based buffer overflow in extract_name (called from hash_questions and fuzz_util.c). NOTE: the vendor's position is that CVE-2021-45951 through CVE-2021-45957 \"do not represent real vulnerabilities, to the best of our knowledge.",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.86"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-45954/dnsmasq@2.86",
+   "id": "CVE-2021-45954",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-45954"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Dnsmasq 2.86 has a heap-based buffer overflow in extract_name (called from answer_auth and FuzzAuth). NOTE: the vendor's position is that CVE-2021-45951 through CVE-2021-45957 \"do not represent real vulnerabilities, to the best of our knowledge.",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.86"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-45955/dnsmasq@2.86",
+   "id": "CVE-2021-45955",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-45955"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Dnsmasq 2.86 has a heap-based buffer overflow in resize_packet (called from FuzzResizePacket and fuzz_rfc1035.c) because of the lack of a proper bounds check upon pseudo header re-insertion. NOTE: the vendor's position is that CVE-2021-45951 through CVE-2021-45957 \"do not represent real vulnerabilit",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.86"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-45956/dnsmasq@2.86",
+   "id": "CVE-2021-45956",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-45956"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Dnsmasq 2.86 has a heap-based buffer overflow in print_mac (called from log_packet and dhcp_reply). NOTE: the vendor's position is that CVE-2021-45951 through CVE-2021-45957 \"do not represent real vulnerabilities, to the best of our knowledge.",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.86"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-45957/dnsmasq@2.86",
+   "id": "CVE-2021-45957",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-45957"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Dnsmasq 2.86 has a heap-based buffer overflow in answer_request (called from FuzzAnswerTheRequest and fuzz_rfc1035.c). NOTE: the vendor's position is that CVE-2021-45951 through CVE-2021-45957 \"do not represent real vulnerabilities, to the best of our knowledge.",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.86"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2022-0934/dnsmasq@2.86",
+   "id": "CVE-2022-0934",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0934"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A single-byte, non-arbitrary write/use-after-free flaw was found in dnsmasq. This flaw allows an attacker who sends a crafted packet processed by dnsmasq, potentially causing a denial of service.",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.86"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2023-28450/dnsmasq@2.86",
+   "id": "CVE-2023-28450",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-28450"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "An issue was discovered in Dnsmasq before 2.90. The default maximum EDNS.0 UDP packet size was set to 4096 but should be 1232 because of DNS Flag Day 2020.",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.86"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2023-50387/dnsmasq@2.86",
+   "id": "CVE-2023-50387",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-50387"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Certain DNSSEC aspects of the DNS protocol (in RFC 4033, 4034, 4035, 6840, and related RFCs) allow remote attackers to cause a denial of service (CPU consumption) via one or more DNSSEC responses, aka the \"KeyTrap\" issue. One of the concerns is that, when there is a zone with many DNSKEY and RRSIG r",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.86"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2026-12725/dnsmasq@2.86",
+   "id": "CVE-2026-12725",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12725"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.9,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A heap-based buffer overflow was found in dnsmasq. When DNSSEC validation and\nquery logging are both enabled, logging of DS or DNSKEY replies containing\nunsupported algorithm or digest types can cause dnsmasq to write past the end\nof an internal logging buffer. A remote attacker able to supply such ",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.86"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2026-12969/dnsmasq@2.86",
+   "id": "CVE-2026-12969",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12969"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.3,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "An out-of-bounds read vulnerability exists in dnsmasq's find_soa() function in src/rfc1035.c. When parsing NS section records, extract_name() is called with extrabytes=0, failing to validate that 10 additional bytes exist for fixed-length DNS record fields. A remote attacker controlling a DNS zone c",
+   "affects": [
+    {
+     "ref": "dnsmasq@2.86"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-36369/dropbear@2020.81",
+   "id": "CVE-2021-36369",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-36369"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "An issue was discovered in Dropbear through 2020.81. Due to a non-RFC-compliant check of the available authentication methods in the client-side SSH code, it is possible for an SSH server to change the login process in its favor. This attack can bypass additional security measures such as FIDO2 toke",
+   "affects": [
+    {
+     "ref": "dropbear@2020.81"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2023-48795/dropbear@2020.81",
+   "id": "CVE-2023-48795",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-48795"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.9,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The SSH transport protocol with certain OpenSSH extensions, found in OpenSSH before 9.6 and other products, allows remote attackers to bypass integrity checks such that some packets are omitted (from the extension negotiation message), and a client and server may consequently end up with a connectio",
+   "affects": [
+    {
+     "ref": "dropbear@2020.81"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-32292/libjson-c@0.15",
+   "id": "CVE-2021-32292",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-32292"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "An issue was discovered in json-c from 20200420 (post 0.14 unreleased code) through 0.15-20200726. A stack-buffer-overflow exists in the auxiliary sample program json_parse which is located in the function parseit.",
+   "affects": [
+    {
+     "ref": "libjson-c@0.15"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2020-12762/libjson-c@0.15",
+   "id": "CVE-2020-12762",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-12762"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.8,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "json-c through 0.14 has an integer overflow and out-of-bounds write via a large JSON file, as demonstrated by printbuf_memappend.",
+   "affects": [
+    {
+     "ref": "libjson-c@0.15"
+    }
+   ],
+   "properties": []
+  }
+ ]
+}

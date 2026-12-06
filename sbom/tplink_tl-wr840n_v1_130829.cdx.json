@@ -1,0 +1,141 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-09-08T16:34:23+00:00",
+  "tools": [
+   {
+    "vendor": "SecIOT",
+    "name": "firmware-component-identification",
+    "version": "1.0"
+   }
+  ],
+  "component": {
+   "type": "firmware",
+   "bom-ref": "tplink_tl-wr840n_v1_130829",
+   "name": "tl-wr840n_v1",
+   "version": "2013",
+   "publisher": "tp-link",
+   "properties": [
+    {
+     "name": "firmware:source",
+     "value": "tplink"
+    },
+    {
+     "name": "firmware:sha256",
+     "value": "1acad1d32613e229c218439de3f5aa98312874c9becdd6e0090d7cc789842366"
+    },
+    {
+     "name": "firmware:year",
+     "value": "2013"
+    }
+   ]
+  }
+ },
+ "components": [
+  {
+   "type": "library",
+   "bom-ref": "libc@unknown",
+   "name": "libc",
+   "version": "unknown",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.69"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "6"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_le"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "iptables@1.4.21",
+   "name": "iptables",
+   "version": "1.4.21",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.88"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "3"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_le"
+    }
+   ],
+   "cpe": "cpe:2.3:a:netfilter:iptables:1.4.21:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "libgcc@unknown",
+   "name": "libgcc",
+   "version": "unknown",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.66"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_le"
+    }
+   ]
+  }
+ ],
+ "vulnerabilities": [
+  {
+   "bom-ref": "CVE-2012-2663/iptables@1.4.21",
+   "id": "CVE-2012-2663",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2012-2663"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "extensions/libxt_tcp.c in iptables through 1.4.21 does not match TCP SYN+FIN packets in --syn rules, which might allow remote attackers to bypass intended firewall restrictions via crafted packets.  NOTE: the CVE-2012-6638 fix makes this issue less relevant.",
+   "affects": [
+    {
+     "ref": "iptables@1.4.21"
+    }
+   ],
+   "properties": []
+  }
+ ]
+}

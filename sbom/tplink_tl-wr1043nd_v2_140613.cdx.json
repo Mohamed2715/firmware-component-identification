@@ -1,0 +1,2156 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-09-08T16:34:23+00:00",
+  "tools": [
+   {
+    "vendor": "SecIOT",
+    "name": "firmware-component-identification",
+    "version": "1.0"
+   }
+  ],
+  "component": {
+   "type": "firmware",
+   "bom-ref": "tplink_tl-wr1043nd_v2_140613",
+   "name": "tl-wr1043nd_v2",
+   "version": "2014",
+   "publisher": "tp-link",
+   "properties": [
+    {
+     "name": "firmware:source",
+     "value": "tplink"
+    },
+    {
+     "name": "firmware:sha256",
+     "value": "59c4d7e31163bae8cd3d16b5d85365515e73d383f99b682dd3ffbdfc4011d822"
+    },
+    {
+     "name": "firmware:year",
+     "value": "2014"
+    }
+   ]
+  }
+ },
+ "components": [
+  {
+   "type": "library",
+   "bom-ref": "libc@unknown",
+   "name": "libc",
+   "version": "unknown",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.70"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "8"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "libupnp@1.6.6",
+   "name": "libupnp",
+   "version": "1.6.6",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "banner"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.98"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "3"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    },
+    {
+     "name": "identification:evidence",
+     "value": "libupnp-1.6.6"
+    }
+   ],
+   "cpe": "cpe:2.3:a:libupnp_project:libupnp:1.6.6:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "hostapd@2.0",
+   "name": "hostapd",
+   "version": "2.0",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "banner"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.98"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    },
+    {
+     "name": "identification:evidence",
+     "value": "hostapd v2.0"
+    }
+   ],
+   "cpe": "cpe:2.3:a:w1.fi:hostapd:2.0:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "iptables@1.4.21",
+   "name": "iptables",
+   "version": "1.4.21",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.65"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ],
+   "cpe": "cpe:2.3:a:netfilter:iptables:1.4.21:*:*:*:*:*:*:*"
+  },
+  {
+   "type": "library",
+   "bom-ref": "libgcc@unknown",
+   "name": "libgcc",
+   "version": "unknown",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.98"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "ppp@unknown",
+   "name": "ppp",
+   "version": "unknown",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "classifier"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.55"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "wpa_supplicant@2.0",
+   "name": "wpa_supplicant",
+   "version": "2.0",
+   "scope": "required",
+   "properties": [
+    {
+     "name": "identification:method",
+     "value": "banner"
+    },
+    {
+     "name": "identification:confidence",
+     "value": "0.98"
+    },
+    {
+     "name": "identification:binaries",
+     "value": "1"
+    },
+    {
+     "name": "firmware:architecture",
+     "value": "mips_be"
+    },
+    {
+     "name": "identification:evidence",
+     "value": "wpa_supplicant v2.0"
+    }
+   ],
+   "cpe": "cpe:2.3:a:w1.fi:wpa_supplicant:2.0:*:*:*:*:*:*:*"
+  }
+ ],
+ "vulnerabilities": [
+  {
+   "bom-ref": "CVE-2012-5958/libupnp@1.6.6",
+   "id": "CVE-2012-5958",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2012-5958"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 10.0,
+     "severity": "high",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "Stack-based buffer overflow in the unique_service_name function in ssdp/ssdp_server.c in the SSDP parser in the portable SDK for UPnP Devices (aka libupnp, formerly the Intel SDK for UPnP devices) before 1.6.18 allows remote attackers to execute arbitrary code via a UDP packet with a crafted string ",
+   "affects": [
+    {
+     "ref": "libupnp@1.6.6"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2016-8863/libupnp@1.6.6",
+   "id": "CVE-2016-8863",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-8863"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Heap-based buffer overflow in the create_url_list function in gena/gena_device.c in Portable UPnP SDK (aka libupnp) before 1.6.21 allows remote attackers to cause a denial of service (crash) or possibly execute arbitrary code via a valid URI followed by an invalid one in the CALLBACK header of an SU",
+   "affects": [
+    {
+     "ref": "libupnp@1.6.6"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2016-6255/libupnp@1.6.6",
+   "id": "CVE-2016-6255",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-6255"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Portable UPnP SDK (aka libupnp) before 1.6.21 allows remote attackers to write to arbitrary files in the webroot via a POST request without a registered handler.",
+   "affects": [
+    {
+     "ref": "libupnp@1.6.6"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2020-13848/libupnp@1.6.6",
+   "id": "CVE-2020-13848",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-13848"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Portable UPnP SDK (aka libupnp) 1.12.1 and earlier allows remote attackers to cause a denial of service (crash) via a crafted SSDP message due to a NULL pointer dereference in the functions FindServiceControlURLPath and FindServiceEventURLPath in genlib/service_table/service_table.c.",
+   "affects": [
+    {
+     "ref": "libupnp@1.6.6"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2022-23303/hostapd@2.0",
+   "id": "CVE-2022-23303",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-23303"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of SAE in hostapd before 2.10 and wpa_supplicant before 2.10 are vulnerable to side channel attacks as a result of cache access patterns. NOTE: this issue exists because of an incomplete fix for CVE-2019-9494.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2022-23304/hostapd@2.0",
+   "id": "CVE-2022-23304",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-23304"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-pwd in hostapd before 2.10 and wpa_supplicant before 2.10 are vulnerable to side-channel attacks as a result of cache access patterns. NOTE: this issue exists because of an incomplete fix for CVE-2019-9495.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-13082/hostapd@2.0",
+   "id": "CVE-2017-13082",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-13082"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Wi-Fi Protected Access (WPA and WPA2) that supports IEEE 802.11r allows reinstallation of the Pairwise Transient Key (PTK) Temporal Key (TK) during the fast BSS transmission (FT) handshake, allowing an attacker within radio range to replay, decrypt, or spoof frames.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9497/hostapd@2.0",
+   "id": "CVE-2019-9497",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9497"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-PWD in hostapd EAP Server and wpa_supplicant EAP Peer do not validate the scalar and element values in EAP-pwd-Commit. This vulnerability may allow an attacker to complete EAP-PWD authentication without knowing the password. However, unless the crypto library does not impl",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9498/hostapd@2.0",
+   "id": "CVE-2019-9498",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9498"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-PWD in hostapd EAP Server, when built against a crypto library missing explicit validation on imported elements, do not validate the scalar and element values in EAP-pwd-Commit. An attacker may be able to use invalid scalar/element values to complete authentication, gainin",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9499/hostapd@2.0",
+   "id": "CVE-2019-9499",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9499"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-PWD in wpa_supplicant EAP Peer, when built against a crypto library missing explicit validation on imported elements, do not validate the scalar and element values in EAP-pwd-Commit. An attacker may complete authentication, session key and control of the data connection wi",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2016-4476/hostapd@2.0",
+   "id": "CVE-2016-4476",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-4476"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "hostapd 0.6.7 through 2.5 and wpa_supplicant 0.6.7 through 2.5 do not reject \\n and \\r characters in passphrase parameters, which allows remote attackers to cause a denial of service (daemon outage) via a crafted WPS operation.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2016-10743/hostapd@2.0",
+   "id": "CVE-2016-10743",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-10743"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "hostapd before 2.6 does not prevent use of the low-quality PRNG that is reached by an os_random() function call.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9496/hostapd@2.0",
+   "id": "CVE-2019-9496",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9496"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "An invalid authentication sequence could result in the hostapd process terminating due to missing state validation steps when processing the SAE confirm message when in hostapd/AP mode. All version of hostapd with SAE support are vulnerable. An attacker may force the hostapd process to terminate, pe",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-10064/hostapd@2.0",
+   "id": "CVE-2019-10064",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-10064"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "hostapd before 2.6, in EAP mode, makes calls to the rand() and random() standard library functions without any preceding srand() or srandom() call, which results in inappropriate use of deterministic values. This was fixed in conjunction with CVE-2016-10743.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2020-12695/hostapd@2.0",
+   "id": "CVE-2020-12695",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-12695"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The Open Connectivity Foundation UPnP specification before 2020-04-17 does not forbid the acceptance of a subscription request with a delivery URL on a different network segment than the fully qualified event-subscription URL, aka the CallStranger issue.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2014-3686/hostapd@2.0",
+   "id": "CVE-2014-3686",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2014-3686"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.8,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "wpa_supplicant and hostapd 0.7.2 through 2.2, when running with certain configurations and using wpa_cli or hostapd_cli with action scripts, allows remote attackers to execute arbitrary commands via a crafted frame.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-13077/hostapd@2.0",
+   "id": "CVE-2017-13077",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-13077"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.8,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Wi-Fi Protected Access (WPA and WPA2) allows reinstallation of the Pairwise Transient Key (PTK) Temporal Key (TK) during the four-way handshake, allowing an attacker within radio range to replay, decrypt, or spoof frames.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-13084/hostapd@2.0",
+   "id": "CVE-2017-13084",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-13084"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.8,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Wi-Fi Protected Access (WPA and WPA2) allows reinstallation of the Station-To-Station-Link (STSL) Transient Key (STK) during the PeerKey handshake, allowing an attacker within radio range to replay, decrypt, or spoof frames.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-13086/hostapd@2.0",
+   "id": "CVE-2017-13086",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-13086"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.8,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Wi-Fi Protected Access (WPA and WPA2) allows reinstallation of the Tunneled Direct-Link Setup (TDLS) Peer Key (TPK) during the TDLS handshake, allowing an attacker within radio range to replay, decrypt, or spoof frames.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-16275/hostapd@2.0",
+   "id": "CVE-2019-16275",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-16275"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "hostapd before 2.10 and wpa_supplicant before 2.10 allow an incorrect indication of disconnection in certain situations because source address validation is mishandled. This is a denial of service that should have been prevented by PMF (aka management frame protection). The attacker must send a craf",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2022-37660/hostapd@2.0",
+   "id": "CVE-2022-37660",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-37660"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "In hostapd 2.10 and earlier, the PKEX code remains active even after a successful PKEX association. An attacker that successfully bootstrapped public keys with another entity using PKEX in the past, will be able to subvert a future bootstrapping by passively observing public keys, re-using the encry",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2026-58374/hostapd@2.0",
+   "id": "CVE-2026-58374",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58374"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "In hostapd before 2.12, a missing bounds check in AP-mode Wi-Fi 7 (IEEE 802.11be) Multi-Link Operation (MLO) association request processing allows an unauthenticated attacker within wireless range to send a crafted management frame containing a malformed Multi-Link Element or Per-STA Profile subelem",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9494/hostapd@2.0",
+   "id": "CVE-2019-9494",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9494"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.9,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of SAE in hostapd and wpa_supplicant are vulnerable to side channel attacks as a result of observable timing differences and cache access patterns. An attacker may be able to gain leaked information from a side channel attack that can be used for full password recovery. Both host",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-11555/hostapd@2.0",
+   "id": "CVE-2019-11555",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-11555"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.9,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The EAP-pwd implementation in hostapd (EAP server) before 2.8 and wpa_supplicant (EAP peer) before 2.8 does not validate fragmentation reassembly state properly for a case where an unexpected fragment could be received. This could result in process termination due to a NULL pointer dereference (deni",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-13377/hostapd@2.0",
+   "id": "CVE-2019-13377",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-13377"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.9,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of SAE and EAP-pwd in hostapd and wpa_supplicant 2.x through 2.8 are vulnerable to side-channel attacks as a result of observable timing differences and cache access patterns when Brainpool curves are used. An attacker may be able to gain leaked information from a side-channel at",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-13078/hostapd@2.0",
+   "id": "CVE-2017-13078",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-13078"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.3,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Wi-Fi Protected Access (WPA and WPA2) allows reinstallation of the Group Temporal Key (GTK) during the four-way handshake, allowing an attacker within radio range to replay frames from access points to clients.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-13079/hostapd@2.0",
+   "id": "CVE-2017-13079",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-13079"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.3,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Wi-Fi Protected Access (WPA and WPA2) that supports IEEE 802.11w allows reinstallation of the Integrity Group Temporal Key (IGTK) during the four-way handshake, allowing an attacker within radio range to spoof frames from access points to clients.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-13080/hostapd@2.0",
+   "id": "CVE-2017-13080",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-13080"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.3,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Wi-Fi Protected Access (WPA and WPA2) allows reinstallation of the Group Temporal Key (GTK) during the group key handshake, allowing an attacker within radio range to replay frames from access points to clients.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-13081/hostapd@2.0",
+   "id": "CVE-2017-13081",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-13081"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.3,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Wi-Fi Protected Access (WPA and WPA2) that supports IEEE 802.11w allows reinstallation of the Integrity Group Temporal Key (IGTK) during the group key handshake, allowing an attacker within radio range to spoof frames from access points to clients.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-13087/hostapd@2.0",
+   "id": "CVE-2017-13087",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-13087"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.3,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Wi-Fi Protected Access (WPA and WPA2) that support 802.11v allows reinstallation of the Group Temporal Key (GTK) when processing a Wireless Network Management (WNM) Sleep Mode Response frame, allowing an attacker within radio range to replay frames from access points to clients.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-13088/hostapd@2.0",
+   "id": "CVE-2017-13088",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-13088"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.3,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Wi-Fi Protected Access (WPA and WPA2) that support 802.11v allows reinstallation of the Integrity Group Temporal Key (IGTK) when processing a Wireless Network Management (WNM) Sleep Mode Response frame, allowing an attacker within radio range to replay frames from access points to clients.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2015-4143/hostapd@2.0",
+   "id": "CVE-2015-4143",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-4143"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.0,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "The EAP-pwd server and peer implementation in hostapd and wpa_supplicant 1.0 through 2.4 allows remote attackers to cause a denial of service (out-of-bounds read and crash) via a crafted (1) Commit or (2) Confirm message payload.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2015-4144/hostapd@2.0",
+   "id": "CVE-2015-4144",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-4144"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.0,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "The EAP-pwd server and peer implementation in hostapd and wpa_supplicant 1.0 through 2.4 does not validate that a message is long enough to contain the Total-Length field, which allows remote attackers to cause a denial of service (crash) via a crafted message.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2015-4145/hostapd@2.0",
+   "id": "CVE-2015-4145",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-4145"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.0,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "The EAP-pwd server and peer implementation in hostapd and wpa_supplicant 1.0 through 2.4 does not validate a fragment is already being processed, which allows remote attackers to cause a denial of service (memory leak) via a crafted message.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2015-4146/hostapd@2.0",
+   "id": "CVE-2015-4146",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-4146"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.0,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "The EAP-pwd peer implementation in hostapd and wpa_supplicant 1.0 through 2.4 does not clear the L (Length) and M (More) flags before determining if a response should be fragmented, which allows remote attackers to cause a denial of service (crash) via a crafted message.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2015-8041/hostapd@2.0",
+   "id": "CVE-2015-8041",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-8041"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.0,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "Multiple integer overflows in the NDEF record parser in hostapd before 2.5 and wpa_supplicant before 2.5 allow remote attackers to cause a denial of service (process crash or infinite loop) via a large payload length field value in an (1) WPS or (2) P2P NFC NDEF record, which triggers an out-of-boun",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2015-4141/hostapd@2.0",
+   "id": "CVE-2015-4141",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-4141"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 4.3,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "The WPS UPnP function in hostapd, when using WPS AP, and wpa_supplicant, when using WPS external registrar (ER), 0.7.0 through 2.4 allows remote attackers to cause a denial of service (crash) via a negative chunk length, which triggers an out-of-bounds read or heap-based buffer overflow.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2015-4142/hostapd@2.0",
+   "id": "CVE-2015-4142",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-4142"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 4.3,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "Integer underflow in the WMM Action frame parser in hostapd 0.5.5 through 2.4 and wpa_supplicant 0.7.0 through 2.4, when used for AP mode MLME/SME functionality, allows remote attackers to cause a denial of service (crash) via a crafted frame, which triggers an out-of-bounds read.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9495/hostapd@2.0",
+   "id": "CVE-2019-9495",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9495"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 3.7,
+     "severity": "low",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-PWD in hostapd and wpa_supplicant are vulnerable to side-channel attacks as a result of cache access patterns. All versions of hostapd and wpa_supplicant with EAP-PWD support are vulnerable. The ability to install and execute applications is necessary for a successful atta",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2025-24912/hostapd@2.0",
+   "id": "CVE-2025-24912",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-24912"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 3.7,
+     "severity": "low",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "hostapd fails to process crafted RADIUS packets properly. When hostapd authenticates wi-fi devices with RADIUS authentication, an attacker in the position between the hostapd and the RADIUS server may inject crafted RADIUS packets and force RADIUS authentications to fail.",
+   "affects": [
+    {
+     "ref": "hostapd@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2012-2663/iptables@1.4.21",
+   "id": "CVE-2012-2663",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2012-2663"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "extensions/libxt_tcp.c in iptables through 1.4.21 does not match TCP SYN+FIN packets in --syn rules, which might allow remote attackers to bypass intended firewall restrictions via crafted packets.  NOTE: the CVE-2012-6638 fix makes this issue less relevant.",
+   "affects": [
+    {
+     "ref": "iptables@1.4.21"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2022-23303/wpa_supplicant@2.0",
+   "id": "CVE-2022-23303",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-23303"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of SAE in hostapd before 2.10 and wpa_supplicant before 2.10 are vulnerable to side channel attacks as a result of cache access patterns. NOTE: this issue exists because of an incomplete fix for CVE-2019-9494.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2022-23304/wpa_supplicant@2.0",
+   "id": "CVE-2022-23304",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-23304"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 9.8,
+     "severity": "critical",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-pwd in hostapd before 2.10 and wpa_supplicant before 2.10 are vulnerable to side-channel attacks as a result of cache access patterns. NOTE: this issue exists because of an incomplete fix for CVE-2019-9495.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-13082/wpa_supplicant@2.0",
+   "id": "CVE-2017-13082",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-13082"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Wi-Fi Protected Access (WPA and WPA2) that supports IEEE 802.11r allows reinstallation of the Pairwise Transient Key (PTK) Temporal Key (TK) during the fast BSS transmission (FT) handshake, allowing an attacker within radio range to replay, decrypt, or spoof frames.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9497/wpa_supplicant@2.0",
+   "id": "CVE-2019-9497",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9497"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-PWD in hostapd EAP Server and wpa_supplicant EAP Peer do not validate the scalar and element values in EAP-pwd-Commit. This vulnerability may allow an attacker to complete EAP-PWD authentication without knowing the password. However, unless the crypto library does not impl",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9498/wpa_supplicant@2.0",
+   "id": "CVE-2019-9498",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9498"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-PWD in hostapd EAP Server, when built against a crypto library missing explicit validation on imported elements, do not validate the scalar and element values in EAP-pwd-Commit. An attacker may be able to use invalid scalar/element values to complete authentication, gainin",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9499/wpa_supplicant@2.0",
+   "id": "CVE-2019-9499",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9499"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 8.1,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-PWD in wpa_supplicant EAP Peer, when built against a crypto library missing explicit validation on imported elements, do not validate the scalar and element values in EAP-pwd-Commit. An attacker may complete authentication, session key and control of the data connection wi",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2016-4476/wpa_supplicant@2.0",
+   "id": "CVE-2016-4476",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-4476"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "hostapd 0.6.7 through 2.5 and wpa_supplicant 0.6.7 through 2.5 do not reject \\n and \\r characters in passphrase parameters, which allows remote attackers to cause a denial of service (daemon outage) via a crafted WPS operation.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9496/wpa_supplicant@2.0",
+   "id": "CVE-2019-9496",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9496"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "An invalid authentication sequence could result in the hostapd process terminating due to missing state validation steps when processing the SAE confirm message when in hostapd/AP mode. All version of hostapd with SAE support are vulnerable. An attacker may force the hostapd process to terminate, pe",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2021-27803/wpa_supplicant@2.0",
+   "id": "CVE-2021-27803",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-27803"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 7.5,
+     "severity": "high",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "A vulnerability was discovered in how p2p/p2p_pd.c in wpa_supplicant before 2.10 processes P2P (Wi-Fi Direct) provision discovery requests. It could result in denial of service or other impact (potentially execution of arbitrary code), for an attacker within radio range.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2014-3686/wpa_supplicant@2.0",
+   "id": "CVE-2014-3686",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2014-3686"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.8,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "wpa_supplicant and hostapd 0.7.2 through 2.2, when running with certain configurations and using wpa_cli or hostapd_cli with action scripts, allows remote attackers to execute arbitrary commands via a crafted frame.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-13077/wpa_supplicant@2.0",
+   "id": "CVE-2017-13077",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-13077"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.8,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Wi-Fi Protected Access (WPA and WPA2) allows reinstallation of the Pairwise Transient Key (PTK) Temporal Key (TK) during the four-way handshake, allowing an attacker within radio range to replay, decrypt, or spoof frames.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-13084/wpa_supplicant@2.0",
+   "id": "CVE-2017-13084",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-13084"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.8,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Wi-Fi Protected Access (WPA and WPA2) allows reinstallation of the Station-To-Station-Link (STSL) Transient Key (STK) during the PeerKey handshake, allowing an attacker within radio range to replay, decrypt, or spoof frames.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-13086/wpa_supplicant@2.0",
+   "id": "CVE-2017-13086",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-13086"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.8,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Wi-Fi Protected Access (WPA and WPA2) allows reinstallation of the Tunneled Direct-Link Setup (TDLS) Peer Key (TPK) during the TDLS handshake, allowing an attacker within radio range to replay, decrypt, or spoof frames.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2018-14526/wpa_supplicant@2.0",
+   "id": "CVE-2018-14526",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-14526"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "An issue was discovered in rsn_supp/wpa.c in wpa_supplicant 2.0 through 2.6. Under certain conditions, the integrity of EAPOL-Key messages is not checked, leading to a decryption oracle. An attacker within range of the Access Point and client can abuse the vulnerability to recover sensitive informat",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-16275/wpa_supplicant@2.0",
+   "id": "CVE-2019-16275",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-16275"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "hostapd before 2.10 and wpa_supplicant before 2.10 allow an incorrect indication of disconnection in certain situations because source address validation is mishandled. This is a denial of service that should have been prevented by PMF (aka management frame protection). The attacker must send a craf",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2023-52160/wpa_supplicant@2.0",
+   "id": "CVE-2023-52160",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-52160"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 6.5,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementation of PEAP in wpa_supplicant through 2.10 allows authentication bypass. For a successful attack, wpa_supplicant must be configured to not verify the network's TLS certificate during Phase 1 authentication, and an eap_peap_decrypt vulnerability can then be abused to skip Phase 2 authe",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2015-5314/wpa_supplicant@2.0",
+   "id": "CVE-2015-5314",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-5314"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.9,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The eap_pwd_process function in eap_server/eap_server_pwd.c in hostapd 2.x before 2.6 does not validate that the reassembly buffer is large enough for the final fragment when used with (1) an internal EAP server or (2) a RADIUS server and EAP-pwd is enabled in a runtime configuration, which allows r",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2015-5315/wpa_supplicant@2.0",
+   "id": "CVE-2015-5315",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-5315"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.9,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The eap_pwd_process function in eap_peer/eap_pwd.c in wpa_supplicant 2.x before 2.6 does not validate that the reassembly buffer is large enough for the final fragment when EAP-pwd is enabled in a network configuration profile, which allows remote attackers to cause a denial of service (process term",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2015-5316/wpa_supplicant@2.0",
+   "id": "CVE-2015-5316",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-5316"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.9,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The eap_pwd_perform_confirm_exchange function in eap_peer/eap_pwd.c in wpa_supplicant 2.x before 2.6, when EAP-pwd is enabled in a network configuration profile, allows remote attackers to cause a denial of service (NULL pointer dereference and daemon crash) via an EAP-pwd Confirm message followed b",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9494/wpa_supplicant@2.0",
+   "id": "CVE-2019-9494",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9494"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.9,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of SAE in hostapd and wpa_supplicant are vulnerable to side channel attacks as a result of observable timing differences and cache access patterns. An attacker may be able to gain leaked information from a side channel attack that can be used for full password recovery. Both host",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-11555/wpa_supplicant@2.0",
+   "id": "CVE-2019-11555",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-11555"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.9,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The EAP-pwd implementation in hostapd (EAP server) before 2.8 and wpa_supplicant (EAP peer) before 2.8 does not validate fragmentation reassembly state properly for a case where an unexpected fragment could be received. This could result in process termination due to a NULL pointer dereference (deni",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2015-1863/wpa_supplicant@2.0",
+   "id": "CVE-2015-1863",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-1863"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.8,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "Heap-based buffer overflow in wpa_supplicant 1.0 through 2.4 allows remote attackers to cause a denial of service (crash), read memory, or possibly execute arbitrary code via crafted SSID information in a management frame when creating or updating P2P entries.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-13078/wpa_supplicant@2.0",
+   "id": "CVE-2017-13078",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-13078"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.3,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Wi-Fi Protected Access (WPA and WPA2) allows reinstallation of the Group Temporal Key (GTK) during the four-way handshake, allowing an attacker within radio range to replay frames from access points to clients.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-13079/wpa_supplicant@2.0",
+   "id": "CVE-2017-13079",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-13079"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.3,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Wi-Fi Protected Access (WPA and WPA2) that supports IEEE 802.11w allows reinstallation of the Integrity Group Temporal Key (IGTK) during the four-way handshake, allowing an attacker within radio range to spoof frames from access points to clients.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-13080/wpa_supplicant@2.0",
+   "id": "CVE-2017-13080",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-13080"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.3,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Wi-Fi Protected Access (WPA and WPA2) allows reinstallation of the Group Temporal Key (GTK) during the group key handshake, allowing an attacker within radio range to replay frames from access points to clients.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-13081/wpa_supplicant@2.0",
+   "id": "CVE-2017-13081",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-13081"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.3,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Wi-Fi Protected Access (WPA and WPA2) that supports IEEE 802.11w allows reinstallation of the Integrity Group Temporal Key (IGTK) during the group key handshake, allowing an attacker within radio range to spoof frames from access points to clients.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-13087/wpa_supplicant@2.0",
+   "id": "CVE-2017-13087",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-13087"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.3,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Wi-Fi Protected Access (WPA and WPA2) that support 802.11v allows reinstallation of the Group Temporal Key (GTK) when processing a Wireless Network Management (WNM) Sleep Mode Response frame, allowing an attacker within radio range to replay frames from access points to clients.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2017-13088/wpa_supplicant@2.0",
+   "id": "CVE-2017-13088",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-13088"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.3,
+     "severity": "medium",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "Wi-Fi Protected Access (WPA and WPA2) that support 802.11v allows reinstallation of the Integrity Group Temporal Key (IGTK) when processing a Wireless Network Management (WNM) Sleep Mode Response frame, allowing an attacker within radio range to replay frames from access points to clients.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2015-4143/wpa_supplicant@2.0",
+   "id": "CVE-2015-4143",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-4143"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.0,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "The EAP-pwd server and peer implementation in hostapd and wpa_supplicant 1.0 through 2.4 allows remote attackers to cause a denial of service (out-of-bounds read and crash) via a crafted (1) Commit or (2) Confirm message payload.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2015-4144/wpa_supplicant@2.0",
+   "id": "CVE-2015-4144",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-4144"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.0,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "The EAP-pwd server and peer implementation in hostapd and wpa_supplicant 1.0 through 2.4 does not validate that a message is long enough to contain the Total-Length field, which allows remote attackers to cause a denial of service (crash) via a crafted message.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2015-4145/wpa_supplicant@2.0",
+   "id": "CVE-2015-4145",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-4145"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.0,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "The EAP-pwd server and peer implementation in hostapd and wpa_supplicant 1.0 through 2.4 does not validate a fragment is already being processed, which allows remote attackers to cause a denial of service (memory leak) via a crafted message.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2015-4146/wpa_supplicant@2.0",
+   "id": "CVE-2015-4146",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-4146"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.0,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "The EAP-pwd peer implementation in hostapd and wpa_supplicant 1.0 through 2.4 does not clear the L (Length) and M (More) flags before determining if a response should be fragmented, which allows remote attackers to cause a denial of service (crash) via a crafted message.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2015-8041/wpa_supplicant@2.0",
+   "id": "CVE-2015-8041",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-8041"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 5.0,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "Multiple integer overflows in the NDEF record parser in hostapd before 2.5 and wpa_supplicant before 2.5 allow remote attackers to cause a denial of service (process crash or infinite loop) via a large payload length field value in an (1) WPS or (2) P2P NFC NDEF record, which triggers an out-of-boun",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2015-4141/wpa_supplicant@2.0",
+   "id": "CVE-2015-4141",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-4141"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 4.3,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "The WPS UPnP function in hostapd, when using WPS AP, and wpa_supplicant, when using WPS external registrar (ER), 0.7.0 through 2.4 allows remote attackers to cause a denial of service (crash) via a negative chunk length, which triggers an out-of-bounds read or heap-based buffer overflow.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2015-4142/wpa_supplicant@2.0",
+   "id": "CVE-2015-4142",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-4142"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 4.3,
+     "severity": "medium",
+     "method": "CVSSv2"
+    }
+   ],
+   "description": "Integer underflow in the WMM Action frame parser in hostapd 0.5.5 through 2.4 and wpa_supplicant 0.7.0 through 2.4, when used for AP mode MLME/SME functionality, allows remote attackers to cause a denial of service (crash) via a crafted frame, which triggers an out-of-bounds read.",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  },
+  {
+   "bom-ref": "CVE-2019-9495/wpa_supplicant@2.0",
+   "id": "CVE-2019-9495",
+   "source": {
+    "name": "NVD",
+    "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-9495"
+   },
+   "ratings": [
+    {
+     "source": {
+      "name": "NVD"
+     },
+     "score": 3.7,
+     "severity": "low",
+     "method": "CVSSv31"
+    }
+   ],
+   "description": "The implementations of EAP-PWD in hostapd and wpa_supplicant are vulnerable to side-channel attacks as a result of cache access patterns. All versions of hostapd and wpa_supplicant with EAP-PWD support are vulnerable. The ability to install and execute applications is necessary for a successful atta",
+   "affects": [
+    {
+     "ref": "wpa_supplicant@2.0"
+    }
+   ],
+   "properties": []
+  }
+ ]
+}
